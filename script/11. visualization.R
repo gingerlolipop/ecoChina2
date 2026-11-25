@@ -2501,6 +2501,11 @@ run_figure("topk_zone_diagnostics", {
 
 run_figure("topk_matched_change", {
   change <- read_required(topk_table_file("matched_change.csv"))
+  source(file.path(base_dir, "functions", "plot_matched_top3_change.R"), local = TRUE)
+  plot_matched_top3_change(
+    change, file.path(figure_dir, "topk", "matched_top3_change.pdf"),
+    eco_topk_rule_version
+  )
   change[, share := area_km2 / sum(area_km2), by = .(scenario, k)]
   change[, scenario_label := factor(
     scenario_label(scenario), levels = scenario_label(future_scenarios)

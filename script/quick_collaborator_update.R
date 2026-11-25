@@ -121,7 +121,7 @@ eco_brief_plots <- function(out, normal_agreement, ecosystem_area, transition,
     graphics::par(mfrow = c(1, length(scenarios)), oma = c(3.2, 0, 2, 0))
     for (s in scenarios) map_plot(source_indices(display[[s]]$ecotype_top3), scenario_title(s),
                                   zone_colors, seq(0.5, length(zone_codes) + 0.5, by = 1))
-    graphics::mtext("Multi-Forest, reference-assisted Top-3 ecotype niches", side = 3, outer = TRUE, cex = 1.2)
+    graphics::mtext("Multi-Forest Top-3 ecotype assignments", side = 3, outer = TRUE, cex = 1.2)
     graphics::mtext("Grey: unavailable or outside reference footprint. Ecotype colour key supplied separately.",
                     side = 1, outer = TRUE, line = 1, cex = 0.8)
   })
