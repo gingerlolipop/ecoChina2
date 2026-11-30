@@ -1,0 +1,458 @@
+[
+  {
+    "zoneID": 1,
+    "zone": "One year one ripe fields with cold-tolerant crops of short growth duration",
+    "category": "cropland",
+    "category2": "cropland",
+    "COLOR": "#FFD23F",
+    "count": 15353
+  },
+  {
+    "zoneID": 2,
+    "zone": "Needleleaf forests in cold-temperate zone and on mountains in temperate zone",
+    "category": "cold_temperate_needleleaf_forest",
+    "category2": "forest",
+    "COLOR": "#005A32",
+    "count": 284343
+  },
+  {
+    "zoneID": 3,
+    "zone": "Broadleaf deciduous forests in temperate zone",
+    "category": "temperate_deciduous_forest",
+    "category2": "forest",
+    "COLOR": "#33A02C",
+    "count": 553420
+  },
+  {
+    "zoneID": 4,
+    "zone": "Grass, Carex and forb swamp meadows",
+    "category": "swamp_meadow",
+    "category2": "wetland",
+    "COLOR": "#00B4D8",
+    "count": 92312
+  },
+  {
+    "zoneID": 5,
+    "zone": "Grass and forb meadows",
+    "category": "meadow",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#B8DE29",
+    "count": 191879
+  },
+  {
+    "zoneID": 6,
+    "zone": "Cold-temperate and temperate marshes",
+    "category": "marsh",
+    "category2": "wetland",
+    "COLOR": "#0077B6",
+    "count": 92003
+  },
+  {
+    "zoneID": 7,
+    "zone": "Deciduous scrubs in temperate zone",
+    "category": "temperate_scrub",
+    "category2": "scrub",
+    "COLOR": "#C77DFF",
+    "count": 221602
+  },
+  {
+    "zoneID": 8,
+    "zone": "Rare / original raster odd value",
+    "category": "rare_or_error",
+    "category2": "rare_or_error",
+    "COLOR": "#BDBDBD",
+    "count": null
+  },
+  {
+    "zoneID": 9,
+    "zone": "Needleleaf and deciduous broadleaf mixed forests in temperate zone",
+    "category": "mixed_forest",
+    "category2": "forest",
+    "COLOR": "#2CA25F",
+    "count": 30540
+  },
+  {
+    "zoneID": 10,
+    "zone": "Needleleaf forests on mountains in subtropical and tropical zones",
+    "category": "mountain_needleleaf_forest",
+    "category2": "forest",
+    "COLOR": "#006D77",
+    "count": 147373
+  },
+  {
+    "zoneID": 11,
+    "zone": "Temperate grass and forb meadow steppes",
+    "category": "meadow_steppe",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#D9ED92",
+    "count": 147426
+  },
+  {
+    "zoneID": 12,
+    "zone": "One year one ripe grain fields and cold-tolerant economic crop fields",
+    "category": "cropland",
+    "category2": "cropland",
+    "COLOR": "#F8961E",
+    "count": 375765
+  },
+  {
+    "zoneID": 13,
+    "zone": "Temperate tufted grass steppes",
+    "category": "tufted_grass_steppe",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#DDA15E",
+    "count": 620911
+  },
+  {
+    "zoneID": 14,
+    "zone": "Microphyllous deciduous woodlands in temperate zone",
+    "category": "temperate_woodland",
+    "category2": "forest",
+    "COLOR": "#8AC926",
+    "count": 33001
+  },
+  {
+    "zoneID": 15,
+    "zone": "Grass and forb halophytic meadows",
+    "category": "halophytic_meadow",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#FF70A6",
+    "count": 242556
+  },
+  {
+    "zoneID": 16,
+    "zone": "Kobresia spp. and forb high-cold meadows",
+    "category": "high_cold_meadow",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#90BE6D",
+    "count": 917167
+  },
+  {
+    "zoneID": 17,
+    "zone": "Alpine tundra",
+    "category": "alpine_tundra",
+    "category2": "alpine_vegetation",
+    "COLOR": "#A2D2FF",
+    "count": 2032
+  },
+  {
+    "zoneID": 18,
+    "zone": "Subalpine broadleaf deciduous scrubs",
+    "category": "subalpine_scrub",
+    "category2": "scrub",
+    "COLOR": "#9D4EDD",
+    "count": 113046
+  },
+  {
+    "zoneID": 19,
+    "zone": "No vegetation",
+    "category": "no_vegetation",
+    "category2": "no_vegetation",
+    "COLOR": "#E0E0E0",
+    "count": 800196
+  },
+  {
+    "zoneID": 20,
+    "zone": "Alpine sparse vegetation",
+    "category": "alpine_sparse",
+    "category2": "alpine_vegetation",
+    "COLOR": "#B8C0FF",
+    "count": 411347
+  },
+  {
+    "zoneID": 21,
+    "zone": "One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations",
+    "category": "cropland_orchard_plantation",
+    "category2": "cropland",
+    "COLOR": "#F3722C",
+    "count": 610148
+  },
+  {
+    "zoneID": 22,
+    "zone": "Alpine cushion vegetation",
+    "category": "alpine_cushion",
+    "category2": "alpine_vegetation",
+    "COLOR": "#CDB4DB",
+    "count": 43164
+  },
+  {
+    "zoneID": 23,
+    "zone": "Shrub deserts",
+    "category": "shrub_desert",
+    "category2": "desert",
+    "COLOR": "#B5651D",
+    "count": 330737
+  },
+  {
+    "zoneID": 24,
+    "zone": "Semi-shrub and dwarf semi-shrub deserts",
+    "category": "semi_shrub_desert",
+    "category2": "desert",
+    "COLOR": "#9C6644",
+    "count": 846694
+  },
+  {
+    "zoneID": 25,
+    "zone": "Temperate tufted low grass and nano-semi-shrub desert steppes",
+    "category": "desert_steppe",
+    "category2": "desert",
+    "COLOR": "#BC6C25",
+    "count": 237969
+  },
+  {
+    "zoneID": 26,
+    "zone": "Bamboo forests and scrubs in subtropical and tropical zones",
+    "category": "bamboo",
+    "category2": "forest",
+    "COLOR": "#00A878",
+    "count": 40966
+  },
+  {
+    "zoneID": 27,
+    "zone": "Two years three ripes or one year two ripes grain fields and deciduous orchards",
+    "category": "cropland_orchard",
+    "category2": "cropland",
+    "COLOR": "#FFB703",
+    "count": 866811
+  },
+  {
+    "zoneID": 28,
+    "zone": "Broadleaf deciduous forests in subtropical zone",
+    "category": "subtropical_deciduous_forest",
+    "category2": "forest",
+    "COLOR": "#52B788",
+    "count": 46263
+  },
+  {
+    "zoneID": 29,
+    "zone": "Dwarf semi-arboreous deserts",
+    "category": "semi_arboreous_desert",
+    "category2": "desert",
+    "COLOR": "#7F5539",
+    "count": 164699
+  },
+  {
+    "zoneID": 30,
+    "zone": "Needleleaf forests in subtropical zone",
+    "category": "subtropical_needleleaf_forest",
+    "category2": "forest",
+    "COLOR": "#1B9AAA",
+    "count": 580358
+  },
+  {
+    "zoneID": 31,
+    "zone": "Grass and Carex spp. high-cold steppes",
+    "category": "high_cold_steppe",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#48CAE4",
+    "count": 848105
+  },
+  {
+    "zoneID": 32,
+    "zone": "Succulent halophytic dwarf semi-shrub deserts",
+    "category": "halophytic_desert",
+    "category2": "desert",
+    "COLOR": "#E63946",
+    "count": 62847
+  },
+  {
+    "zoneID": 33,
+    "zone": "One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards",
+    "category": "cropland_orchard",
+    "category2": "cropland",
+    "COLOR": "#FDB833",
+    "count": 391144
+  },
+  {
+    "zoneID": 34,
+    "zone": "Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone",
+    "category": "subtropical_mixed_forest",
+    "category2": "forest",
+    "COLOR": "#2A9D8F",
+    "count": 5163
+  },
+  {
+    "zoneID": 35,
+    "zone": "Steppe shrub deserts",
+    "category": "steppe_shrub_desert",
+    "category2": "desert",
+    "COLOR": "#D62828",
+    "count": 32917
+  },
+  {
+    "zoneID": 36,
+    "zone": "Broadleaf evergreen and deciduous mixed forests in subtropical zone",
+    "category": "subtropical_mixed_broadleaf_forest",
+    "category2": "forest",
+    "COLOR": "#40916C",
+    "count": 22763
+  },
+  {
+    "zoneID": 37,
+    "zone": "Needleleaf forests in temperate zone",
+    "category": "temperate_needleleaf_forest",
+    "category2": "forest",
+    "COLOR": "#0B3D2E",
+    "count": 193911
+  },
+  {
+    "zoneID": 38,
+    "zone": "Annual herb deserts",
+    "category": "annual_herb_desert",
+    "category2": "desert",
+    "COLOR": "#F4A261",
+    "count": 30035
+  },
+  {
+    "zoneID": 39,
+    "zone": "Sclerophyllous broadleaf evergreen forests in subtropical zone",
+    "category": "sclerophyll_broadleaf_forest",
+    "category2": "forest",
+    "COLOR": "#118AB2",
+    "count": 22033
+  },
+  {
+    "zoneID": 40,
+    "zone": "Subtropical and tropical grasslands",
+    "category": "subtropical_tropical_grassland",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#AACC00",
+    "count": 341246
+  },
+  {
+    "zoneID": 41,
+    "zone": "Temperate grasslands",
+    "category": "temperate_grassland",
+    "category2": "grassland_meadow_steppe",
+    "COLOR": "#70E000",
+    "count": 91481
+  },
+  {
+    "zoneID": 42,
+    "zone": "Cushion nano-semi-shrub high-cold deserts",
+    "category": "high_cold_desert",
+    "category2": "desert",
+    "COLOR": "#8D99AE",
+    "count": 157267
+  },
+  {
+    "zoneID": 43,
+    "zone": "High-cold marshes",
+    "category": "high_cold_marsh",
+    "category2": "wetland",
+    "COLOR": "#4CC9F0",
+    "count": 5708
+  },
+  {
+    "zoneID": 44,
+    "zone": "Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones",
+    "category": "subtropical_tropical_scrub",
+    "category2": "scrub",
+    "COLOR": "#F72585",
+    "count": 576554
+  },
+  {
+    "zoneID": 45,
+    "zone": "Subalpine needleleaf evergreen scrubs",
+    "category": "subalpine_needleleaf_scrub",
+    "category2": "scrub",
+    "COLOR": "#7209B7",
+    "count": 16418
+  },
+  {
+    "zoneID": 46,
+    "zone": "Subalpine sclerophyllous broadleaf evergreen scrubs",
+    "category": "subalpine_sclerophyll_scrub",
+    "category2": "scrub",
+    "COLOR": "#B5179E",
+    "count": 136995
+  },
+  {
+    "zoneID": 47,
+    "zone": "One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations",
+    "category": "cropland_orchard_plantation",
+    "category2": "cropland",
+    "COLOR": "#FF6D00",
+    "count": 359409
+  },
+  {
+    "zoneID": 48,
+    "zone": "Subtropical and tropical marshes",
+    "category": "subtropical_tropical_marsh",
+    "category2": "wetland",
+    "COLOR": "#00BFA6",
+    "count": 2400
+  },
+  {
+    "zoneID": 49,
+    "zone": "Broadleaf evergreen forests in subtropical zone",
+    "category": "subtropical_evergreen_forest",
+    "category2": "forest",
+    "COLOR": "#006400",
+    "count": 158047
+  },
+  {
+    "zoneID": 50,
+    "zone": "Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones",
+    "category": "xeromorphic_succulent_thorny_scrub",
+    "category2": "scrub",
+    "COLOR": "#FF006E",
+    "count": 2515
+  },
+  {
+    "zoneID": 51,
+    "zone": "Needleleaf forests in tropical zone",
+    "category": "tropical_needleleaf_forest",
+    "category2": "forest",
+    "COLOR": "#003F5C",
+    "count": 40
+  },
+  {
+    "zoneID": 52,
+    "zone": "Tropical rain forests",
+    "category": "tropical_rain_forest",
+    "category2": "forest",
+    "COLOR": "#00C853",
+    "count": 24103
+  },
+  {
+    "zoneID": 53,
+    "zone": "One year three ripes grain fields; tropical evergreen orchards and economic tree plantations",
+    "category": "tropical_cropland_orchard_plantation",
+    "category2": "cropland",
+    "COLOR": "#FF9F1C",
+    "count": 67859
+  },
+  {
+    "zoneID": 54,
+    "zone": "Tropical mangroves",
+    "category": "mangrove",
+    "category2": "wetland",
+    "COLOR": "#006D5B",
+    "count": 11883
+  },
+  {
+    "zoneID": 55,
+    "zone": "Tropical monsoon forests",
+    "category": "tropical_monsoon_forest",
+    "category2": "forest",
+    "COLOR": "#00A676",
+    "count": 6461
+  },
+  {
+    "zoneID": 56,
+    "zone": "Broadleaf evergreen succulent scrub and dwarf forest on coral islands in tropical zone",
+    "category": "coral_island_scrub_dwarf_forest",
+    "category2": "scrub",
+    "COLOR": "#FF477E",
+    "count": 3
+  },
+  {
+    "zoneID": 99,
+    "zone": "Novel Ecosystem",
+    "category": "novel",
+    "category2": "novel",
+    "COLOR": "#1A1A1A",
+    "count": null
+  }
+]

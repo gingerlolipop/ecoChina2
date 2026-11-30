@@ -8,7 +8,7 @@
 # Important:
 #   - Colors are matched by the real raster value zoneID.
 #   - zoneID 8 is kept in the palette as a safeguard, but never shown in legends.
-#   - zoneID 99 is novel ecosystem / no suitable current zone.
+#   - zoneID 99 identifies the Novel Ecosystem class.
 #   - Zone names are hard-coded here, so the name legend does not depend on
 #     unstable JSON/CSV column names.
 
@@ -106,7 +106,7 @@ color_df <- data.frame(
     "Tropical mangroves",
     "Tropical monsoon forests",
     "Broadleaf evergreen succulent scrub and dwarf forest on coral islands in tropical zone",
-    "Novel zone / no suitable current zone"
+    "Novel Ecosystem"
   ),
   category = c(
     "cropland", "cold_temperate_needleleaf_forest", "temperate_deciduous_forest", "swamp_meadow", "meadow", "marsh",
@@ -194,20 +194,31 @@ if (!is.null(existing_palette)) {
   existing_palette$zoneID <- as.integer(existing_palette$zoneID)
   existing_palette$count <- as.integer(existing_palette$count)
   color_df <- existing_palette[, names(color_df), drop = FALSE]
+  color_df$zone[color_df$zoneID == 99L] <- "Novel Ecosystem"
+}
+
+# Migrate the display name in each existing file without replacing its colours.
+palette_to_write <- function(file) {
+  current <- if (file.exists(file)) read_palette_file(file) else NULL
+  if (!palette_valid(current)) return(color_df)
+  novel <- current$zoneID == 99L
+  if (identical(current$zone[novel], "Novel Ecosystem")) return(NULL)
+  current$zone[novel] <- "Novel Ecosystem"
+  current
 }
 
 write_palette_csv <- function(file) {
-  current <- if (file.exists(file)) read_palette_file(file) else NULL
-  if (palette_valid(current)) return(invisible(FALSE))
-  write.csv(color_df, file, row.names = FALSE, na = "")
+  current <- palette_to_write(file)
+  if (is.null(current)) return(invisible(FALSE))
+  write.csv(current, file, row.names = FALSE, na = "")
   invisible(TRUE)
 }
 
 write_palette_json <- function(file) {
-  current <- if (file.exists(file)) read_palette_file(file) else NULL
-  if (palette_valid(current)) return(invisible(FALSE))
+  current <- palette_to_write(file)
+  if (is.null(current)) return(invisible(FALSE))
   writeLines(
-    toJSON(color_df, dataframe = "rows", pretty = TRUE, auto_unbox = TRUE, na = "null"),
+    toJSON(current, dataframe = "rows", pretty = TRUE, auto_unbox = TRUE, na = "null"),
     file
   )
   invisible(TRUE)
@@ -363,7 +374,8 @@ plot_zone_legend <- function(pal, out_file, type = c("ID", "name"),
     rect(xleft = x0, ybottom = y - 0.32,
          xright = x1, ytop = y + 0.32,
          col = legend_df$COLOR, border = NA)
-    text(tx, y, labels = legend_df$zoneID,
+    label <- ifelse(legend_df$zoneID == 99L, "Novel Ecosystem", legend_df$zoneID)
+    text(tx, y, labels = label,
          adj = c(0, 0.5), cex = 0.85, col = "black")
     dev.off()
     
@@ -385,7 +397,8 @@ plot_zone_legend <- function(pal, out_file, type = c("ID", "name"),
     tx <- x1 + text_gap
     y <- row_id
     
-    label <- paste0(legend_df$zoneID, ". ", legend_df$zone)
+    label <- ifelse(legend_df$zoneID == 99L, "Novel Ecosystem",
+                    paste0(legend_df$zoneID, ". ", legend_df$zone))
     
     open_device(out_file, width = 20, height = max(6, 0.34 * n_row + 0.8), res = 300)
     par(bg = "white", fg = "black", col.axis = "black", col.main = "black",

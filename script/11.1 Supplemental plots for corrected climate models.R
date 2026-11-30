@@ -159,13 +159,14 @@ palette <- fread(require_file(palette_file))
 palette[, zoneID := as.integer(zoneID)]
 palette_map <- palette[zoneID != 8][order(zoneID)]
 
+palette_map[zoneID == novel_value, `:=`(zone = "Novel Ecosystem", COLOR = "#1A1A1A")]
 if (!(novel_value %in% palette_map$zoneID)) {
   palette_map <- rbind(
     palette_map,
     data.table(
       zoneID = novel_value,
-      zone = "Novel",
-      COLOR = "#333333"
+      zone = "Novel Ecosystem",
+      COLOR = "#1A1A1A"
     ),
     fill = TRUE
   )
@@ -472,3 +473,4 @@ fwrite(
 )
 
 cat("\nCOMPLETE\n")
+

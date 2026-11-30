@@ -140,6 +140,9 @@ zone_labels <- setNames(
   paste0("Zone ", zone_palette$zoneID),
   as.character(zone_palette$zoneID)
 )
+zone_labels[["99"]] <- "Novel Ecosystem"
+change_colors <- c(stable = "#3B8C6E", changed = "#E3A43B", novel = zone_colors[["99"]])
+change_labels <- c(stable = "Stable", changed = "Changed", novel = zone_labels[["99"]])
 
 theme_manuscript <- theme_bw(base_size = 10) +
   theme(
@@ -731,12 +734,13 @@ make_chord <- function(data, from, to, value, filename, grid_colors) {
 run_figure("zone_palette_key", {
   key <- copy(zone_palette[zoneID %in% c(modeled_zones, 99L)])
   key[, category_label := tools::toTitleCase(gsub("_", " ", category2))]
+  key[zoneID == 99L, category_label := zone_labels[["99"]]]
   setorder(key, category_label, zoneID)
   key[, position := seq_len(.N), by = category_label]
   key[, zone_factor := factor(zoneID, levels = zone_palette$zoneID)]
   p <- ggplot(key, aes(position, 1, fill = zone_factor)) +
     geom_tile(colour = "white", linewidth = 0.4) +
-    geom_text(aes(label = zoneID), size = 3) +
+    geom_text(data = key[zoneID != 99L], aes(label = zoneID), size = 3) +
     facet_wrap(~ category_label, ncol = 2) +
     scale_fill_manual(values = zone_colors, guide = "none") +
     coord_equal() +
@@ -1777,12 +1781,11 @@ run_figure("future_area_and_transitions", {
   ecosystem[, scenario_label := factor(scenario_label(scenario), levels = scenario_label(scenarios))]
   novel <- ecosystem[zoneID == 99]
   if (!nrow(novel)) stop("No Zone 99 rows in ecosystem_area.csv.")
-  p_novel <- ggplot(novel, aes(scenario_label, area_km2 / 1e6, fill = scenario_label)) +
-    geom_col(width = 0.68) +
-    scale_fill_viridis_d(guide = "none") +
+  p_novel <- ggplot(novel, aes(scenario_label, area_km2 / 1e6)) +
+    geom_col(width = 0.68, fill = zone_colors[["99"]]) +
     labs(
-      x = NULL, y = expression("Novel area (10"^6*" km"^2*")"),
-      caption = "Novel means all 53 current ecotypes have dual suitability < 0.4."
+      x = NULL, y = expression("Novel Ecosystem area (10"^6*" km"^2*")"),
+      caption = "Novel Ecosystem indicates that all 53 ecotypes have dual suitability below 0.4."
     ) + theme_manuscript + theme(axis.text.x = element_text(angle = 35, hjust = 1))
   save_gg(p_novel, file.path(figure_dir, "maps", "novel_area.png"), 8.5, 5.2)
   
@@ -1801,7 +1804,7 @@ run_figure("future_area_and_transitions", {
   ) +
     geom_col(width = 0.75) +
     scale_y_continuous(labels = scales::percent) +
-    scale_fill_manual(values = c(stable = "#3B8C6E", changed = "#E3A43B", novel = "#252525")) +
+    scale_fill_manual(values = change_colors, labels = change_labels) +
     labs(x = NULL, y = "Reference-to-future area share", fill = "Class") +
     theme_manuscript + theme(axis.text.x = element_text(angle = 35, hjust = 1))
   save_gg(p_transition, file.path(figure_dir, "maps", "transition_share.png"), 9, 5.5)
@@ -2516,10 +2519,10 @@ run_figure("topk_matched_change", {
     facet_wrap(~ scenario_label, ncol = 3) +
     scale_y_continuous(labels = scales::percent) +
     scale_x_discrete(labels = paste0("Top-", k_values)) +
-    scale_fill_manual(values = c(stable = "#3B8C6E", changed = "#E3A43B", novel = "#252525")) +
+    scale_fill_manual(values = change_colors, labels = change_labels) +
     labs(
       x = "Same k in reference and future", y = "Area share", fill = "Class",
-      caption = "Novel area is defined independently of k (max dual suitability < 0.4)."
+      caption = "Novel Ecosystem area is independent of k (maximum dual suitability < 0.4)."
     ) + theme_manuscript + theme(legend.position = "top")
   save_gg(p, file.path(figure_dir, "topk", "matched_change.png"), 12, 7)
 })
@@ -2729,7 +2732,6 @@ run_figure("topk_future_maps", {
   }
   display_zone_colors <- zone_colors[as.character(display_zone_ids)]
   display_zone_labels <- zone_labels[as.character(display_zone_ids)]
-  display_zone_labels[["99"]] <- "Novel ecosystem (99)"
   
   # Keep identical colors and factor levels in all eight panels, but expose
   # exactly one legend. Collecting eight guides can retain duplicate legends
@@ -2828,8 +2830,8 @@ run_figure("topk_future_maps", {
       figure_subtitle <-
         "Each future pixel shows its highest dual-suitability ecotype."
       figure_caption <- paste0(
-        "Zone 99 denotes a novel ecosystem (maximum dual suitability < ",
-        dual_threshold, ")."
+        "Novel Ecosystem indicates a maximum dual suitability below ",
+        dual_threshold, "."
       )
     } else {
       figure_title <- paste0(
@@ -2843,9 +2845,8 @@ run_figure("topk_future_maps", {
       )
       figure_caption <- paste0(
         "Top-", k, " is a reference-conditioned sensitivity diagnostic, ",
-        "not an independent categorical forecast. Zone 99 denotes a novel ",
-        "ecosystem (maximum dual suitability < ", dual_threshold,
-        ") and is independent of k."
+        "not an independent categorical forecast. Novel Ecosystem indicates a maximum ",
+        "dual suitability below ", dual_threshold, " for every k."
       )
     }
     

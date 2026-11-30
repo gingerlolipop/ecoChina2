@@ -30,10 +30,10 @@ plot_matched_top3_change <- function(change_table, output_pdf, rule_version) {
   on.exit(grDevices::dev.off(), add = TRUE)
   graphics::par(mar = c(3.5, 0.3, 0.4, 0.5), xaxs = "i", yaxs = "i")
   y <- c(7.2, 6.2, 5.2, 3.3, 2.3, 1.3)
-  colours <- c("#2C7FB8", "#E69F00", "#222222")
+  colours <- c("#31666D", "#E6C691", "#1A1A1A")
   graphics::plot.new()
   graphics::plot.window(xlim = c(-21, 110), ylim = c(0.7, 9.4))
-  graphics::legend(-21, 9.45, legend = c("Same ecotype", "Different ecotype", "Zone 99"),
+  graphics::legend(-21, 9.45, legend = c("Same ecotype", "Different ecotype", "Novel Ecosystem"),
                    fill = colours, border = NA, horiz = TRUE, bty = "n", x.intersp = 0.5)
   graphics::text(-20, c(8.08, 4.18), c("SSP2-4.5", "SSP5-8.5"), adj = 0, font = 2)
   graphics::text(-20, y, rep(periods, length(scenarios)), adj = 0)

@@ -24,13 +24,14 @@ eco_brief_plots <- function(out, normal_agreement, ecosystem_area, transition,
   pal[, zoneID := as.integer(zoneID)]
   pal <- unique(pal[, .(zoneID, zone = as.character(zone), COLOR = as.character(COLOR))])
   if (anyDuplicated(pal$zoneID) || anyNA(pal$COLOR)) stop("Invalid ecotype plotting palette.")
+  pal[zoneID == 99L, `:=`(zone = "Novel Ecosystem", COLOR = "#1A1A1A")]
   pal <- pal[order(zoneID)]
   zone_codes <- pal$zoneID
   zone_colors <- pal$COLOR
   no_data_color <- "#DDDDDD"
   novel_color <- if (99L %in% zone_codes) pal[zoneID == 99L, COLOR][1] else "#1A1A1A"
   change_colors <- c(retained = "#2C7FB8", different_current = "#E69F00", novel = novel_color)
-  change_labels <- c("Same ecotype niche", "Different current ecotype", "Novel ecosystem niche")
+  change_labels <- c("Same ecotype niche", "Different current ecotype", "Novel Ecosystem")
   scenario_label <- function(s) {
     if (identical(s, "normal")) return("Reference period")
     sub("([0-9]{4}-[0-9]{4})(SSP[0-9]+)", "\\1 | \\2", s)
@@ -91,7 +92,8 @@ eco_brief_plots <- function(out, normal_agreement, ecosystem_area, transition,
         y <- nr - row - 0.5
         graphics::rect(col + 0.02, y - 0.17, col + 0.13, y + 0.17,
                        col = key$COLOR[i], border = "#777777")
-        label <- paste0("Zone ", key$zoneID[i], ": ", gsub("_", " ", key$zone[i]))
+        label <- if (key$zoneID[i] == 99L) "Novel Ecosystem" else
+          paste0("Zone ", key$zoneID[i], ": ", gsub("_", " ", key$zone[i]))
         graphics::text(col + 0.17, y, labels = paste(strwrap(label, width = 49), collapse = "\n"),
                        adj = c(0, 0.5), cex = 0.72)
       }
@@ -331,7 +333,7 @@ local({
     if (!all(c("zoneID", "zone", "COLOR") %in% names(palette))) stop("Invalid ecotype colour palette.")
     palette[, zoneID := as.integer(zoneID)]
     if (!99L %in% palette$zoneID) palette <- rbindlist(list(palette,
-      data.table(zoneID = 99L, zone = "Novel ecosystems", COLOR = "#555555")), fill = TRUE)
+      data.table(zoneID = 99L, zone = "Novel Ecosystem", COLOR = "#1A1A1A")), fill = TRUE)
     if (any(!sources %in% palette$zoneID)) stop("Population source ecotypes lack palette entries.")
     label_file <- file.path(root, "species_population_summary.csv")
     species_info <- if (file.exists(label_file)) fread(label_file) else data.table(
@@ -646,3 +648,4 @@ local({
   }
   run_brief()
 })
+

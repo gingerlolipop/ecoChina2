@@ -97,13 +97,13 @@ rank_order <- c(
 change_order <- c(
   "Stable ecotype niche",
   "Changed ecotype niche",
-  "Novel ecosystem"
+  "Novel Ecosystem"
 )
 
 change_colors <- c(
   "Stable ecotype niche" = "#4C78A8",
   "Changed ecotype niche" = "#F2B134",
-  "Novel ecosystem" = "#333333"
+  "Novel Ecosystem" = "#1A1A1A"
 )
 
 
@@ -218,12 +218,16 @@ if (length(missing_matched_columns) > 0L) {
   )
 }
 
+if ("change_class" %in% names(matched)) {
+  matched[change_code == 3L, change_class := "Novel Ecosystem"]
+}
+
 matched[
   ,
   change_label := fcase(
     change_code == 1L, "Stable ecotype niche",
     change_code == 2L, "Changed ecotype niche",
-    change_code == 3L, "Novel ecosystem"
+    change_code == 3L, "Novel Ecosystem"
   )
 ]
 
@@ -326,9 +330,9 @@ for (method_value in method_order) {
       y = "Mapped area (%)",
       fill = NULL,
       caption = paste0(
-        "Future Top-3 and Top-5 restore the observed ecotype only within the first k ranks ",
-        "and at its own dual suitability >= 0.4; otherwise Top-1 is used. ",
-        "Reference diagnostics use ranks only. Zone 99 is independent of k."
+        "Future Top-3 and Top-5 retain the observed ecotype if it ranks within the first k and its dual suitability is at least 0.4.\n",
+        "Otherwise the Top-1 assignment is used. ",
+        "Reference-period ranks have no cutoff. Novel Ecosystem area is independent of k."
       )
     ) +
     theme_article(
@@ -401,7 +405,7 @@ novel[
       levels = ssp_order
     ),
     area_million_km2 = area_km2 / 1e6,
-    result_class = "Novel ecosystem"
+    result_class = "Novel Ecosystem"
   )
 ]
 
@@ -446,11 +450,11 @@ novel_plot <- ggplot(
   )
 ) +
   geom_line(
-    color = "black",
+    color = "#1A1A1A",
     linewidth = 0.7
   ) +
   geom_point(
-    color = "black",
+    color = "#1A1A1A",
     fill = "white",
     size = 2.2,
     stroke = 0.65
@@ -480,14 +484,14 @@ novel_plot <- ggplot(
     )
   ) +
   labs(
-    title = "Projected novel ecosystem area",
+    title = "Projected Novel Ecosystem area",
     subtitle = paste0(
       "All 53 current ecotypes have dual suitability < 0.4; ",
       "this definition is independent of Top-k."
     ),
     x = "Future period",
     y = expression(
-      "Novel ecosystem area (million " * km^2 * ")"
+      "Novel Ecosystem area (million " * km^2 * ")"
     ),
     linetype = NULL,
     shape = NULL
@@ -517,6 +521,7 @@ cat(
   "Matched Top-k and novel-ecosystem figures completed.\n",
   "No raster or model analysis was rerun.\n",
   "Use Figure_var_7_matched_topk_ecotype_niche_change_*.png for Top-k.\n",
-  "Use Figure_var_6_novel_ecosystem_area.png for Zone 99.\n",
+  "Use Figure_var_6_novel_ecosystem_area.png for Novel Ecosystem area.\n",
   sep = ""
 )
+

@@ -1243,14 +1243,15 @@ palette_map <- palette[
   zoneID != 8
 ][order(zoneID)]
 
+palette_map[zoneID == novel_value, `:=`(zone = "Novel Ecosystem", COLOR = "#1A1A1A")]
 if (!(novel_value %in% palette_map$zoneID)) {
   
   palette_map <- rbind(
     palette_map,
     data.table(
       zoneID = novel_value,
-      zone = "Novel",
-      COLOR = "#333333"
+      zone = "Novel Ecosystem",
+      COLOR = "#1A1A1A"
     ),
     fill = TRUE
   )
@@ -2111,7 +2112,7 @@ topk_retention_labels <- c(
   "Reference ecotype ranks 2-3",
   "Reference ecotype ranks 4-5",
   "Reference ecotype below Top-5",
-  "No-analogue niche space"
+  "Novel Ecosystem"
 )
 
 topk_retention_colors <- c(
@@ -2119,7 +2120,7 @@ topk_retention_colors <- c(
   "#D9C27E",
   "#D4A373",
   "#B5654D",
-  "#333333"
+  "#1A1A1A"
 )
 
 topk_cell_area <- cellSize(
@@ -2923,7 +2924,7 @@ if (requireNamespace(
 
 # 8. Novel niche space and Top-1 assignment change ==============================
 
-novel_area <- ecosystem_area[zoneID == novel_value]
+novel_area <- ecosystem_area[zoneID == novel_value][, zone := "Novel Ecosystem"]
 
 novel_area[
   ,
@@ -2935,17 +2936,17 @@ novel_area[
 
 figure_6 <- ggplot(
   novel_area,
-  aes(x = period, y = area_km2, group = method_label, color = method_label)
+  aes(x = period, y = area_km2, group = method_label,
+      linetype = method_label, shape = method_label)
 ) +
-  geom_line(linewidth = 0.9) +
-  geom_point(size = 2.1) +
-  scale_color_manual(values = main_method_colors) +
+  geom_line(linewidth = 0.9, colour = "#1A1A1A") +
+  geom_point(size = 2.1, colour = "#1A1A1A") +
   facet_wrap(~ ssp, nrow = 1, scales = "free_y") +
   labs(
     x = "Future period",
-    y = expression("Novel niche-space area (km"^2*")"),
-    color = NULL,
-    title = "Projected novel niche space for the 53 current ecotypes (dual suitability < 0.4)"
+    y = expression("Novel Ecosystem area (km"^2*")"),
+    linetype = NULL, shape = NULL,
+    title = "Projected Novel Ecosystem area (all 53 ecotypes below 0.4)"
   ) +
   theme_bw(base_size = 11) +
   theme(
@@ -3079,7 +3080,7 @@ transition_summary[
       labels = c(
         "Reference ecotype remains Top-1",
         "Different current ecotype is Top-1",
-        "No-analogue niche space"
+        "Novel Ecosystem"
       )
     )
   )
@@ -3095,7 +3096,7 @@ figure_7 <- ggplot(
     values = c(
       "Reference ecotype remains Top-1" = "#5B8E7D",
       "Different current ecotype is Top-1" = "#D4A373",
-      "No-analogue niche space" = "#333333"
+      "Novel Ecosystem" = "#1A1A1A"
     )
   ) +
   scale_y_continuous(labels = function(x) paste0(round(x * 100), "%")) +
@@ -4890,10 +4891,6 @@ figure_11b <- ggplot(
     )
   ) +
   scale_y_continuous(
-    limits = c(
-      0,
-      1
-    ),
     breaks = seq(
       0,
       1,
@@ -4909,6 +4906,7 @@ figure_11b <- ggplot(
       )
     }
   ) +
+  coord_cartesian(ylim = c(0, 1)) +
   labs(
     x = "Future period",
     y = "Share of mapped area",
@@ -5277,3 +5275,4 @@ cat(
   "\n",
   sep = ""
 )
+

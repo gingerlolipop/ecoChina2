@@ -1985,7 +1985,7 @@ figure_6b_topk <- ggplot(
     title = "Projected area with the reference-period ecotype not retained by Top-k",
     subtitle = paste(
       "At k > 1, retention requires a first-k future rank and the ecotype's own dual suitability >= 0.4.",
-      "No-analogue niche space is included at every k; expanding k can only reduce the counted area.",
+      "The area counted at every k includes cells classified as Novel Ecosystem.",
       sep = "\n"
     )
   ) +
@@ -2075,7 +2075,7 @@ for (k in rank_cutoffs) {
         k
       ),
       subtitle =
-        "Baseline: reference-period Top-1; restoring its ecotype requires own dual suitability >= 0.4. Novel area is included."
+        "The baseline is the reference-period Top-1 ecotype. Its restoration requires dual suitability >= 0.4.\nThe area includes cells classified as Novel Ecosystem."
     ) +
     theme_bw(
       base_size = 11
@@ -2112,7 +2112,7 @@ analogue_topk[
     minimum_count_label = factor(
       fifelse(
         rank_cutoff == 1L,
-        "No suitable analogue",
+        "Novel Ecosystem",
         paste0(
           "Fewer than ",
           rank_cutoff,
@@ -2120,7 +2120,7 @@ analogue_topk[
         )
       ),
       levels = c(
-        "No suitable analogue",
+        "Novel Ecosystem",
         "Fewer than 3 suitable analogues",
         "Fewer than 5 suitable analogues"
       )
@@ -2140,12 +2140,12 @@ figure_s_analogue_availability <- ggplot(
 ) +
   geom_line(
     linewidth = 0.78,
-    color = "black"
+    color = "#1A1A1A"
   ) +
   geom_point(
     size = 2.0,
     fill = "white",
-    color = "black",
+    color = "#1A1A1A",
     stroke = 0.5
   ) +
   facet_grid(
@@ -2171,7 +2171,7 @@ figure_s_analogue_availability <- ggplot(
     title = "Availability of suitable current-ecotype analogues",
     subtitle = paste(
       "A suitable analogue has dual suitability >= 0.4.",
-      "Rows show areas with zero, fewer than three, or fewer than five suitable analogues.",
+      "Novel Ecosystem indicates zero suitable ecotypes. Other rows show the indicated count thresholds.",
       sep = "\n"
     )
   ) +
@@ -2844,7 +2844,7 @@ cat(
   "Reference-ecotype absence: Top-1 >= Top-3 >= Top-5 PASS\n",
   "Areas below minimum suitable-analogue counts: 1 <= 3 <= 5 PASS\n",
   "Top-1 consistency checks: PASS\n",
-  "Actual novel niche-space figure (from 11.2): Figure_var_6_novel_area.png\n",
+  "Novel Ecosystem area figure (from 11.2): Figure_var_6_novel_area.png\n",
   "Reference-ecotype Top-k figure: Figure_var_6b_reference_ecotype_absent_from_future_topk.png\n",
   "Suitable-analogue availability figure (SI): Figure_S_suitable_current_ecotype_analogue_availability.png\n",
   "Figures: ",
@@ -2855,3 +2855,4 @@ cat(
   "\n",
   sep = ""
 )
+

@@ -224,7 +224,7 @@ default_zone_colors <- function(vals) {
   cols <- grDevices::hcl.colors(n = length(vals), palette = "Dark 3")
   names(cols) <- as.character(vals)
   if ("8" %in% names(cols)) cols["8"] <- "#BDBDBD"
-  if ("99" %in% names(cols)) cols["99"] <- "#333333"
+  if ("99" %in% names(cols)) cols["99"] <- "#1A1A1A"
   cols
 }
 
@@ -233,7 +233,7 @@ load_zone_lookup <- function() {
   cols <- default_zone_colors(vals)
   lookup <- data.table(
     zoneID = vals,
-    zone_label = ifelse(vals == novel_value, "Novel ecotype", paste0("Zone ", vals)),
+    zone_label = ifelse(vals == novel_value, "Novel Ecosystem", paste0("Zone ", vals)),
     color = unname(cols[as.character(vals)])
   )
   pal_files <- unique(c(
@@ -266,7 +266,7 @@ load_zone_lookup <- function() {
       }
     }
   }
-  lookup[zoneID == novel_value, `:=`(zone_label = "Novel ecotype", color = "#333333")]
+  lookup[zoneID == novel_value, `:=`(zone_label = "Novel Ecosystem", color = "#1A1A1A")]
   lookup[]
 }
 
@@ -416,13 +416,14 @@ plot_zone_panel_gg <- function(
     vals <- sort(unique(plot_dt$value))
     vals <- vals[!is.na(vals)]
     cols <- zone_color_vector(vals)
-    if (novel_value %in% vals) cols[as.character(novel_value)] <- "#333333"
+    if (novel_value %in% vals) cols[as.character(novel_value)] <- "#1A1A1A"
     plot_dt[, value_chr := factor(as.character(value), levels = as.character(vals))]
     p <- ggplot(plot_dt, aes(x = x, y = y, fill = value_chr)) +
       geom_raster() +
       facet_wrap(~ panel, ncol = ncol) +
       coord_equal(expand = FALSE) +
-      scale_fill_manual(values = cols, drop = FALSE) +
+      scale_fill_manual(values = cols, drop = FALSE,
+                        labels = function(x) ifelse(x == as.character(novel_value), "Novel Ecosystem", x)) +
       labs(title = plot_title, fill = "Zone") +
       theme_void(base_size = 10) +
       theme(
@@ -790,7 +791,8 @@ run_step("Appendix Figure S4 | Reference-map confusion matrix heatmap", {
   cm[, row_total := sum(count), by = original_zone]
   cm[, prop := count / row_total]
   cm[, original_zone := factor(as.character(original_zone), levels = as.character(model_zoneID))]
-  cm[, predicted_zone := factor(as.character(predicted_zone), levels = as.character(c(model_zoneID, novel_value)))]
+  cm[, predicted_zone := factor(predicted_zone, levels = c(model_zoneID, novel_value),
+                                labels = c(as.character(model_zoneID), "Novel Ecosystem"))]
   p <- ggplot(cm, aes(x = predicted_zone, y = original_zone, fill = prop)) +
     geom_tile(colour = "white", linewidth = 0.15) +
     scale_fill_gradientn(colours = grDevices::hcl.colors(60, palette = "YlGnBu"), name = "Row proportion") +
@@ -883,7 +885,7 @@ run_step("Appendix Figure S6 | Future ecotype maps by workflow", {
 
 # 13. Appendix Figure S7 ========================================================
 
-run_step("Appendix Figure S7 | Novel area trajectory across workflows", {
+run_step("Appendix Figure S7 | Novel Ecosystem area trajectory across workflows", {
   area_list <- list()
   for (m in map_method_order) {
     for (s in scenario_order) {
@@ -910,14 +912,15 @@ run_step("Appendix Figure S7 | Novel area trajectory across workflows", {
   novel_dt[, area_million_km2 := area_km2 / 1e6]
   novel_dt[, scenario_label := factor(scenario_label, levels = scenario_label(scenario_order))]
   novel_dt[, method_label := factor(method_label, levels = map_method_labels[map_method_order])]
-  p <- ggplot(novel_dt, aes(x = scenario_label, y = area_million_km2, group = method_label, colour = method_label)) +
-    geom_line(linewidth = 0.65) +
-    geom_point(size = 2) +
+  p <- ggplot(novel_dt, aes(x = scenario_label, y = area_million_km2, group = method_label,
+                            linetype = method_label, shape = method_label)) +
+    geom_line(linewidth = 0.65, colour = "#1A1A1A") +
+    geom_point(size = 2, colour = "#1A1A1A") +
     labs(
-      title = "Novel ecotype area trajectory across workflows",
+      title = "Novel Ecosystem area by workflow",
       x = NULL,
-      y = expression("Novel area (" * 10^6 * " km"^2 * ")"),
-      colour = "Workflow"
+      y = expression("Novel Ecosystem area (" * 10^6 * " km"^2 * ")"),
+      linetype = "Workflow", shape = "Workflow"
     ) +
     theme_app() +
     theme(axis.text.x = element_text(angle = 35, hjust = 1))
@@ -933,11 +936,11 @@ run_step("Appendix Figure S8 | All-zone area trajectories for optimized workflow
   if (nrow(dt) == 0) stop("No area rows for preferred method: ", preferred_method)
   dt[, area_million_km2 := area_km2 / 1e6]
   dt[, zoneID_chr := as.character(zoneID)]
-  dt[zoneID == novel_value, zoneID_chr := "Novel"]
+  dt[zoneID == novel_value, zoneID_chr := "Novel Ecosystem"]
   dt[, scenario_label := factor(scenario_label, levels = scenario_label(scenario_order))]
   cols <- zone_color_vector(unique(dt$zoneID))
-  if (novel_value %in% dt$zoneID) cols[as.character(novel_value)] <- "#333333"
-  names(cols)[names(cols) == as.character(novel_value)] <- "Novel"
+  if (novel_value %in% dt$zoneID) cols[as.character(novel_value)] <- "#1A1A1A"
+  names(cols)[names(cols) == as.character(novel_value)] <- "Novel Ecosystem"
   p <- ggplot(dt, aes(x = scenario_label, y = area_million_km2, group = zoneID_chr, colour = zoneID_chr)) +
     geom_line(linewidth = 0.4, alpha = 0.8) +
     geom_point(size = 1.1, alpha = 0.8) +
@@ -1423,3 +1426,4 @@ cat0("\nCOMPLETE")
 cat0("Appendix figure folder: ", fig_dir)
 cat0("Appendix table folder: ", tab_dir)
 cat0("Appendix step log: ", log_file)
+
