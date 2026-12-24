@@ -1,0 +1,1149 @@
+Species,scenario,reference_zone,n_suitable,area_km2,reference_name
+robiPse,normal,1,2,2122.8620121828,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,normal,1,3,128.236146629064,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,normal,2,2,16479.6173847486,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,normal,2,3,4035.50769409484,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,normal,2,4,1610.54545698297,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,normal,2,5,294.507492641428,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,normal,2,6,17.8176261873426,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,normal,3,2,110615.975805489,Broadleaf deciduous forests in temperate zone
+robiPse,normal,3,3,47300.9605605676,Broadleaf deciduous forests in temperate zone
+robiPse,normal,3,4,31480.2449430192,Broadleaf deciduous forests in temperate zone
+robiPse,normal,3,5,25784.8725167345,Broadleaf deciduous forests in temperate zone
+robiPse,normal,3,6,2958.36543048674,Broadleaf deciduous forests in temperate zone
+robiPse,normal,3,7,22.3036486663036,Broadleaf deciduous forests in temperate zone
+robiPse,normal,4,2,8900.4072693257,"Grass, Carex and forb swamp meadows"
+robiPse,normal,4,3,1435.86029483594,"Grass, Carex and forb swamp meadows"
+robiPse,normal,4,4,194.977594246292,"Grass, Carex and forb swamp meadows"
+robiPse,normal,4,5,0.682146892340183,"Grass, Carex and forb swamp meadows"
+robiPse,normal,5,2,20114.9509322913,Grass and forb meadows
+robiPse,normal,5,3,4595.00173724532,Grass and forb meadows
+robiPse,normal,5,4,2239.93487522839,Grass and forb meadows
+robiPse,normal,5,5,1764.4386983024,Grass and forb meadows
+robiPse,normal,5,6,134.278079692562,Grass and forb meadows
+robiPse,normal,6,2,7834.03801842292,Cold-temperate and temperate marshes
+robiPse,normal,6,3,1429.57235075079,Cold-temperate and temperate marshes
+robiPse,normal,6,4,84.8929893761201,Cold-temperate and temperate marshes
+robiPse,normal,6,5,20.8904708895392,Cold-temperate and temperate marshes
+robiPse,normal,7,2,34981.6285186989,Deciduous scrubs in temperate zone
+robiPse,normal,7,3,20878.7342962956,Deciduous scrubs in temperate zone
+robiPse,normal,7,4,26106.4913265869,Deciduous scrubs in temperate zone
+robiPse,normal,7,5,24838.1893464813,Deciduous scrubs in temperate zone
+robiPse,normal,7,6,4380.25187565835,Deciduous scrubs in temperate zone
+robiPse,normal,7,7,17.5753570627341,Deciduous scrubs in temperate zone
+robiPse,normal,8,2,54009.5041923869,Rare / original raster odd value
+robiPse,normal,8,3,20624.7586757625,Rare / original raster odd value
+robiPse,normal,8,4,7378.85256070016,Rare / original raster odd value
+robiPse,normal,8,5,3634.02681254523,Rare / original raster odd value
+robiPse,normal,8,6,892.992749518101,Rare / original raster odd value
+robiPse,normal,8,7,7.43693825282145,Rare / original raster odd value
+robiPse,normal,9,2,5358.37565839386,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,normal,9,3,1164.17558409058,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,normal,9,4,38.7298472229729,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,normal,10,2,3442.81589721411,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,normal,10,3,525.44115900974,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,normal,10,4,134.189212940057,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,normal,10,5,17.0330606834617,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,normal,11,2,11952.5935189469,Temperate grass and forb meadow steppes
+robiPse,normal,11,3,4826.48623148358,Temperate grass and forb meadow steppes
+robiPse,normal,11,4,1477.20342134517,Temperate grass and forb meadow steppes
+robiPse,normal,11,5,734.337388804708,Temperate grass and forb meadow steppes
+robiPse,normal,11,6,119.739603060374,Temperate grass and forb meadow steppes
+robiPse,normal,12,2,73055.4167288361,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,12,3,33901.7773213637,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,12,4,9545.83381165726,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,12,5,3869.00920187435,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,12,6,374.38580210509,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,12,7,2.02625892881489,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,normal,13,2,39881.8643532674,Temperate tufted grass steppes
+robiPse,normal,13,3,19150.0015711433,Temperate tufted grass steppes
+robiPse,normal,13,4,7252.1241908441,Temperate tufted grass steppes
+robiPse,normal,13,5,2255.97745816418,Temperate tufted grass steppes
+robiPse,normal,13,6,574.147275859675,Temperate tufted grass steppes
+robiPse,normal,14,2,2667.46668207264,Microphyllous deciduous woodlands in temperate zone
+robiPse,normal,14,3,458.212927553554,Microphyllous deciduous woodlands in temperate zone
+robiPse,normal,14,4,143.76984190442,Microphyllous deciduous woodlands in temperate zone
+robiPse,normal,14,5,19.5479605331969,Microphyllous deciduous woodlands in temperate zone
+robiPse,normal,15,2,12436.960882805,Grass and forb halophytic meadows
+robiPse,normal,15,3,490.145426945939,Grass and forb halophytic meadows
+robiPse,normal,16,2,703.988700375069,Kobresia spp. and forb high-cold meadows
+robiPse,normal,16,3,39.5609305968657,Kobresia spp. and forb high-cold meadows
+robiPse,normal,16,4,17.9991717892728,Kobresia spp. and forb high-cold meadows
+robiPse,normal,18,2,1892.08114583221,Subalpine broadleaf deciduous scrubs
+robiPse,normal,18,3,262.451043688597,Subalpine broadleaf deciduous scrubs
+robiPse,normal,18,4,79.8561147148919,Subalpine broadleaf deciduous scrubs
+robiPse,normal,18,5,9.48523697806883,Subalpine broadleaf deciduous scrubs
+robiPse,normal,19,2,63.8781537693324,No vegetation
+robiPse,normal,19,3,7.35297784467983,No vegetation
+robiPse,normal,19,4,9.29071518818712,No vegetation
+robiPse,normal,19,5,32.5338290942073,No vegetation
+robiPse,normal,21,2,933.318434648976,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,normal,21,3,29.707326530232,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,normal,21,4,1.44635225074291,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,normal,22,2,930.896885643598,Alpine cushion vegetation
+robiPse,normal,22,3,64.6188924876333,Alpine cushion vegetation
+robiPse,normal,23,2,459.223916470071,Shrub deserts
+robiPse,normal,23,3,0.676355307696819,Shrub deserts
+robiPse,normal,23,4,1.35278635430288,Shrub deserts
+robiPse,normal,23,5,12.8498397609305,Shrub deserts
+robiPse,normal,23,6,6.75634494707251,Shrub deserts
+robiPse,normal,23,7,3.37661711427164,Shrub deserts
+robiPse,normal,24,2,1757.26675885269,Semi-shrub and dwarf semi-shrub deserts
+robiPse,normal,24,3,6.71230520221138,Semi-shrub and dwarf semi-shrub deserts
+robiPse,normal,25,2,2538.96371860163,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,normal,25,3,319.581465789838,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,normal,26,2,411.97066632829,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,normal,26,3,89.2805941790028,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,normal,26,4,30.6275832696891,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,normal,27,2,140935.909294397,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,normal,27,3,58719.1139508687,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,normal,27,4,34418.3920282988,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,normal,27,5,14874.6686943301,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,normal,27,6,3315.22971432363,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,normal,28,2,4688.59901641221,Broadleaf deciduous forests in subtropical zone
+robiPse,normal,28,3,2413.13539556602,Broadleaf deciduous forests in subtropical zone
+robiPse,normal,28,4,1091.63234405795,Broadleaf deciduous forests in subtropical zone
+robiPse,normal,28,5,445.623052452826,Broadleaf deciduous forests in subtropical zone
+robiPse,normal,28,6,85.9914066402588,Broadleaf deciduous forests in subtropical zone
+robiPse,normal,29,2,41.4154927016449,Dwarf semi-arboreous deserts
+robiPse,normal,30,2,5636.1315415419,Needleleaf forests in subtropical zone
+robiPse,normal,30,3,1622.53463122419,Needleleaf forests in subtropical zone
+robiPse,normal,30,4,1754.76706483308,Needleleaf forests in subtropical zone
+robiPse,normal,30,5,685.670037936525,Needleleaf forests in subtropical zone
+robiPse,normal,30,6,165.817361577725,Needleleaf forests in subtropical zone
+robiPse,normal,31,2,419.974857129855,Grass and Carex spp. high-cold steppes
+robiPse,normal,32,2,456.564636506621,Succulent halophytic dwarf semi-shrub deserts
+robiPse,normal,33,2,41200.5073266632,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,33,3,40024.1880797152,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,33,4,40170.4974871413,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,33,5,33028.6963499694,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,33,6,6701.87460109618,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,33,7,31.9087390772529,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,normal,34,2,360.876778841512,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,normal,34,3,14.7870077974329,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,normal,34,4,41.7663506548472,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,normal,35,2,174.611964507988,Steppe shrub deserts
+robiPse,normal,36,2,1544.08065458632,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,normal,36,3,332.558343042093,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,normal,36,4,351.572048934773,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,normal,36,5,24.2907936499524,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,normal,36,6,0.71795539560461,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,normal,37,2,55092.7096409825,Needleleaf forests in temperate zone
+robiPse,normal,37,3,22313.7149474378,Needleleaf forests in temperate zone
+robiPse,normal,37,4,18086.9509695356,Needleleaf forests in temperate zone
+robiPse,normal,37,5,9630.47346331886,Needleleaf forests in temperate zone
+robiPse,normal,37,6,1754.61592503753,Needleleaf forests in temperate zone
+robiPse,normal,37,7,21.6280510962625,Needleleaf forests in temperate zone
+robiPse,normal,38,2,10.231981317327,Annual herb deserts
+robiPse,normal,39,2,815.405122064361,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,normal,39,3,121.635057288083,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,normal,39,4,2.91802686614656,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,normal,40,2,2664.80513254898,Subtropical and tropical grasslands
+robiPse,normal,40,3,810.207409297553,Subtropical and tropical grasslands
+robiPse,normal,40,4,688.500797112572,Subtropical and tropical grasslands
+robiPse,normal,40,5,153.814964797223,Subtropical and tropical grasslands
+robiPse,normal,40,6,12.1368539038258,Subtropical and tropical grasslands
+robiPse,normal,41,2,6623.9215957031,Temperate grasslands
+robiPse,normal,41,3,9282.34467152205,Temperate grasslands
+robiPse,normal,41,4,16670.0322324817,Temperate grasslands
+robiPse,normal,41,5,18797.076566582,Temperate grasslands
+robiPse,normal,41,6,3456.41569511977,Temperate grasslands
+robiPse,normal,41,7,33.8878868184519,Temperate grasslands
+robiPse,normal,44,2,6497.35202180719,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,normal,44,3,1653.54549605519,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,normal,44,4,1175.38933792977,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,normal,44,5,318.814106903898,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,normal,44,6,76.3402331410732,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,normal,45,2,2.74277977478695,Subalpine needleleaf evergreen scrubs
+robiPse,normal,46,2,887.065213977523,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,normal,46,3,70.782782869833,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,normal,46,4,16.4102610195541,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,normal,47,2,8274.58228631735,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,normal,47,3,1753.7810901694,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,normal,47,4,426.410910586828,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,normal,47,5,207.534536478953,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,normal,47,6,81.3714186460099,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,normal,49,2,572.098644694403,Broadleaf evergreen forests in subtropical zone
+robiPse,normal,49,3,58.5329596064472,Broadleaf evergreen forests in subtropical zone
+robiPse,normal,49,4,2.89171539667892,Broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP245,1,2,1945.97753534217,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP245,1,3,442.799965546023,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP245,1,4,2.80693365083885,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP245,2,2,18486.5657283194,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP245,2,3,2648.22747613282,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP245,2,4,2612.74848949156,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP245,2,5,653.081109953853,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP245,2,6,124.686306591835,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP245,3,2,117673.52551668,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP245,3,3,37279.4891343042,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP245,3,4,33979.4224977013,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP245,3,5,24309.611651973,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP245,3,6,8596.55705859777,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP245,4,2,11742.568778215,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP245,4,3,2414.12322926204,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP245,4,4,67.7615143642435,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP245,5,2,23182.3992582278,Grass and forb meadows
+robiPse,2011-2040SSP245,5,3,5991.64570289907,Grass and forb meadows
+robiPse,2011-2040SSP245,5,4,1792.90140691755,Grass and forb meadows
+robiPse,2011-2040SSP245,5,5,2551.12305676611,Grass and forb meadows
+robiPse,2011-2040SSP245,5,6,461.00067979713,Grass and forb meadows
+robiPse,2011-2040SSP245,6,2,12205.9949259852,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP245,6,3,944.794579479212,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP245,6,4,286.11674711972,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP245,6,5,35.6586981261177,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP245,7,2,29953.7303278225,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,7,3,16811.1111256871,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,7,4,25238.5732347059,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,7,5,24162.1163604592,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,7,6,4843.27660452838,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,7,7,2.68842903867483,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP245,8,2,58725.415464208,Rare / original raster odd value
+robiPse,2011-2040SSP245,8,3,26427.7476242525,Rare / original raster odd value
+robiPse,2011-2040SSP245,8,4,10685.724110615,Rare / original raster odd value
+robiPse,2011-2040SSP245,8,5,5362.49327344307,Rare / original raster odd value
+robiPse,2011-2040SSP245,8,6,604.706337910334,Rare / original raster odd value
+robiPse,2011-2040SSP245,9,2,8865.35564876615,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP245,9,3,3441.24541202105,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP245,9,4,1218.27722510513,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP245,9,5,37.1446440902081,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP245,9,6,3.15627168359375,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP245,10,2,4838.44919977784,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP245,10,3,584.595906999472,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP245,10,4,179.844717507439,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP245,10,5,19.9376180695248,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP245,11,2,13671.2575793222,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP245,11,3,7147.43926317264,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP245,11,4,2262.40477781593,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP245,11,5,838.259294784193,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP245,11,6,190.152437935372,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP245,12,2,83913.1770733255,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,12,3,35100.7410758124,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,12,4,17014.1607776829,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,12,5,6569.523590636,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,12,6,1083.17966172185,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,12,7,16.1373957538371,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP245,13,2,53379.1823963403,Temperate tufted grass steppes
+robiPse,2011-2040SSP245,13,3,21522.329791826,Temperate tufted grass steppes
+robiPse,2011-2040SSP245,13,4,9776.96936507408,Temperate tufted grass steppes
+robiPse,2011-2040SSP245,13,5,4225.63208106459,Temperate tufted grass steppes
+robiPse,2011-2040SSP245,13,6,690.145476277142,Temperate tufted grass steppes
+robiPse,2011-2040SSP245,14,2,2066.7863656543,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP245,14,3,520.770936420783,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP245,14,4,174.252601701003,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP245,14,5,111.986044144587,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP245,14,6,1.3033843334446,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP245,15,2,8703.02804987281,Grass and forb halophytic meadows
+robiPse,2011-2040SSP245,15,3,1799.08975747415,Grass and forb halophytic meadows
+robiPse,2011-2040SSP245,15,4,17.6931651625099,Grass and forb halophytic meadows
+robiPse,2011-2040SSP245,16,2,2946.01861770586,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP245,16,3,110.119295777029,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP245,16,4,12.9536424537067,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP245,18,2,2928.80941647487,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP245,18,3,272.048043451358,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP245,18,4,64.8593307610808,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP245,18,5,9.49671373336077,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP245,19,2,291.755319940309,No vegetation
+robiPse,2011-2040SSP245,19,3,3.97591166820955,No vegetation
+robiPse,2011-2040SSP245,19,4,43.8159030342131,No vegetation
+robiPse,2011-2040SSP245,21,2,648.33360507106,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2011-2040SSP245,21,3,35.4567840960464,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2011-2040SSP245,22,2,1838.71882734269,Alpine cushion vegetation
+robiPse,2011-2040SSP245,22,3,60.1993229509477,Alpine cushion vegetation
+robiPse,2011-2040SSP245,23,2,72.9137432547169,Shrub deserts
+robiPse,2011-2040SSP245,23,3,2.0278518821454,Shrub deserts
+robiPse,2011-2040SSP245,23,4,4.72674728578043,Shrub deserts
+robiPse,2011-2040SSP245,23,5,18.2573443163486,Shrub deserts
+robiPse,2011-2040SSP245,24,2,2859.80006583486,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2011-2040SSP245,24,3,43.9748854512143,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2011-2040SSP245,25,2,3729.57110680222,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP245,25,3,1053.75685628315,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP245,25,4,1.94638305546141,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP245,26,2,351.290171383023,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,26,3,130.766572467005,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,26,4,15.3067742959509,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,27,2,78035.9982389578,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP245,27,3,33100.8662222315,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP245,27,4,28724.5093167232,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP245,27,5,10351.3500157656,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP245,27,6,1613.73056532738,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP245,28,2,3360.62448470047,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP245,28,3,1109.47094785673,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP245,28,4,972.592602231353,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP245,28,5,52.0276462853241,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP245,28,6,2.11262106720591,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP245,29,2,32.6598955120621,Dwarf semi-arboreous deserts
+robiPse,2011-2040SSP245,30,2,4366.22956070043,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP245,30,3,1469.92267726783,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP245,30,4,1877.56405983883,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP245,30,5,797.291043972759,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP245,30,6,79.1025292748499,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP245,31,2,954.381594124576,Grass and Carex spp. high-cold steppes
+robiPse,2011-2040SSP245,32,2,66.6286513953066,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2011-2040SSP245,33,2,45903.266068784,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP245,33,3,40674.407948394,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP245,33,4,39270.9257593856,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP245,33,5,33794.6837941844,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP245,33,6,7085.23267301766,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP245,34,2,385.720034899866,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP245,34,3,23.6689874699917,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP245,34,4,14.3238647933168,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP245,34,5,23.4639893286114,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP245,35,2,161.992101452427,Steppe shrub deserts
+robiPse,2011-2040SSP245,36,2,1103.92706883485,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP245,36,3,429.740417190223,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP245,36,4,301.787703700319,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP245,36,5,9.98312838685226,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP245,37,2,32701.3431778698,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,37,3,13431.6801481305,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,37,4,13669.6028070963,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,37,5,9142.52027426552,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,37,6,2208.8474007385,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,37,7,2.01366089773369,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP245,38,2,7.03443051528978,Annual herb deserts
+robiPse,2011-2040SSP245,38,3,3.19755080203724,Annual herb deserts
+robiPse,2011-2040SSP245,39,2,699.08672439281,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP245,39,3,87.0434643486262,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP245,39,4,0.72823750604105,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP245,40,2,1751.99840961796,Subtropical and tropical grasslands
+robiPse,2011-2040SSP245,40,3,791.029928446787,Subtropical and tropical grasslands
+robiPse,2011-2040SSP245,40,4,494.078885646234,Subtropical and tropical grasslands
+robiPse,2011-2040SSP245,40,5,66.6199271886173,Subtropical and tropical grasslands
+robiPse,2011-2040SSP245,41,2,5963.25060892882,Temperate grasslands
+robiPse,2011-2040SSP245,41,3,10611.0674654224,Temperate grasslands
+robiPse,2011-2040SSP245,41,4,13049.3988612757,Temperate grasslands
+robiPse,2011-2040SSP245,41,5,17269.092398084,Temperate grasslands
+robiPse,2011-2040SSP245,41,6,2929.19104173861,Temperate grasslands
+robiPse,2011-2040SSP245,43,2,413.299872374601,High-cold marshes
+robiPse,2011-2040SSP245,44,2,4265.21213393747,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,44,3,1660.51375241533,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,44,4,942.403642955004,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,44,5,235.484581529038,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,44,6,74.0138364355803,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP245,45,2,7.93933200877285,Subalpine needleleaf evergreen scrubs
+robiPse,2011-2040SSP245,46,2,1195.04745142923,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP245,46,3,70.720851107553,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP245,46,4,27.0950533889065,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP245,47,2,3075.00480892539,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP245,47,3,973.196036976423,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP245,47,4,327.235928022532,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP245,47,5,218.067020876395,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP245,47,6,86.3656699697046,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP245,49,2,566.464326868773,Broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP245,49,3,39.7561002758269,Broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP245,1,2,2331.8785417833,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP245,1,3,323.057007321906,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP245,1,4,4.20514609803534,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP245,2,2,19049.7635316413,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP245,2,3,2502.99327579579,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP245,2,4,2114.03153293201,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP245,2,5,1252.20767716217,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP245,2,6,99.4451086407685,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP245,3,2,110743.463596391,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,3,3,30779.3438150957,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,3,4,29532.4537639439,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,3,5,24053.8838213763,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,3,6,6544.92095129949,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,3,7,3.3460218159647,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP245,4,2,8915.62253087543,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP245,4,3,2593.72560740498,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP245,4,4,67.435140340848,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP245,5,2,24547.7857619163,Grass and forb meadows
+robiPse,2041-2070SSP245,5,3,5003.32070324642,Grass and forb meadows
+robiPse,2041-2070SSP245,5,4,1935.06753532576,Grass and forb meadows
+robiPse,2041-2070SSP245,5,5,2575.43168673306,Grass and forb meadows
+robiPse,2041-2070SSP245,5,6,503.591243351293,Grass and forb meadows
+robiPse,2041-2070SSP245,6,2,11759.5593986192,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP245,6,3,1041.35663339707,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP245,6,4,237.370754444291,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP245,6,5,120.592361444897,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP245,7,2,28540.393529414,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,7,3,16768.808436014,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,7,4,20019.3536043438,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,7,5,21744.7386838863,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,7,6,4948.35372905262,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,7,7,31.5698261907711,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP245,8,2,55622.1969476648,Rare / original raster odd value
+robiPse,2041-2070SSP245,8,3,22804.5904397854,Rare / original raster odd value
+robiPse,2041-2070SSP245,8,4,9875.87707411591,Rare / original raster odd value
+robiPse,2041-2070SSP245,8,5,9487.20655614234,Rare / original raster odd value
+robiPse,2041-2070SSP245,8,6,985.697993642276,Rare / original raster odd value
+robiPse,2041-2070SSP245,8,7,0.66847378642416,Rare / original raster odd value
+robiPse,2041-2070SSP245,9,2,9475.12723829237,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP245,9,3,3359.21641803935,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP245,9,4,1571.0095608569,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP245,9,5,519.166246065405,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP245,9,6,13.8841112864108,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP245,10,2,4395.34979977555,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP245,10,3,597.535171816128,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP245,10,4,131.913224420725,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP245,10,5,33.5411090056,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP245,11,2,11985.6326844508,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP245,11,3,5556.79086405958,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP245,11,4,2248.15858625508,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP245,11,5,1715.81102991038,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP245,11,6,205.836339794617,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP245,12,2,86939.5256123767,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,12,3,36865.6296729597,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,12,4,13460.8796689902,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,12,5,8630.94878262768,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,12,6,3514.38345172399,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,12,7,4.68106717514229,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP245,13,2,54085.6657873587,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,13,3,23762.1228594351,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,13,4,10768.8566193398,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,13,5,6272.13493009885,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,13,6,2147.64127991157,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,13,7,2.00503498691177,Temperate tufted grass steppes
+robiPse,2041-2070SSP245,14,2,3206.88180062619,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP245,14,3,405.48172650459,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP245,14,4,252.329720806469,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP245,14,5,107.460843142407,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP245,14,6,39.0991679273415,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP245,15,2,13358.0115277599,Grass and forb halophytic meadows
+robiPse,2041-2070SSP245,15,3,1895.07214086399,Grass and forb halophytic meadows
+robiPse,2041-2070SSP245,15,4,10.4371206561942,Grass and forb halophytic meadows
+robiPse,2041-2070SSP245,15,5,0.647580916634083,Grass and forb halophytic meadows
+robiPse,2041-2070SSP245,16,2,3715.64954262669,Kobresia spp. and forb high-cold meadows
+robiPse,2041-2070SSP245,16,3,134.994079436215,Kobresia spp. and forb high-cold meadows
+robiPse,2041-2070SSP245,18,2,3154.24026088463,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP245,18,3,385.581746175194,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP245,18,4,29.740063280541,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP245,18,5,13.4971818844161,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP245,19,2,113.998410048242,No vegetation
+robiPse,2041-2070SSP245,19,3,13.2664706013947,No vegetation
+robiPse,2041-2070SSP245,21,2,277.77760588584,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2041-2070SSP245,21,3,8.67352338958073,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2041-2070SSP245,22,2,1832.09760176709,Alpine cushion vegetation
+robiPse,2041-2070SSP245,22,3,33.9325221505833,Alpine cushion vegetation
+robiPse,2041-2070SSP245,23,2,40.2672093581243,Shrub deserts
+robiPse,2041-2070SSP245,23,3,0.676355307696819,Shrub deserts
+robiPse,2041-2070SSP245,23,4,2.0287627788806,Shrub deserts
+robiPse,2041-2070SSP245,23,5,11.4867351673088,Shrub deserts
+robiPse,2041-2070SSP245,23,6,10.1438107051187,Shrub deserts
+robiPse,2041-2070SSP245,24,2,3176.50333438769,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2041-2070SSP245,24,3,156.700877445369,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2041-2070SSP245,25,2,5969.86357875564,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP245,25,3,1202.08922859503,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP245,25,4,25.3516027729874,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP245,26,2,262.378172704155,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,26,3,73.0807248419552,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,26,4,12.5145406935301,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,27,2,70087.8311880989,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP245,27,3,21174.1186945816,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP245,27,4,16453.2643937611,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP245,27,5,8897.69335837324,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP245,27,6,1155.22413868058,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP245,28,2,2367.93599895683,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP245,28,3,1013.48946933648,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP245,28,4,541.591178960544,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP245,28,5,35.9621525007434,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP245,28,6,38.5909860816746,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP245,30,2,3867.87535165648,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP245,30,3,1952.78416271592,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP245,30,4,1094.24155332157,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP245,30,5,486.962269501073,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP245,30,6,69.6283710567627,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP245,31,2,675.42154605872,Grass and Carex spp. high-cold steppes
+robiPse,2041-2070SSP245,32,2,357.112007760231,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2041-2070SSP245,32,3,2.57487014047575,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2041-2070SSP245,33,2,49672.3740447672,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP245,33,3,33665.7487982525,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP245,33,4,48235.3648013126,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP245,33,5,36058.7412361451,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP245,33,6,6070.53125275848,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP245,34,2,383.267325930995,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP245,34,3,17.2014261761127,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP245,34,4,9.29741757673931,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP245,34,5,23.4639893286114,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP245,35,2,123.391022158298,Steppe shrub deserts
+robiPse,2041-2070SSP245,36,2,982.49307847462,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP245,36,3,322.723286006256,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP245,36,4,83.2509658793473,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP245,37,2,14513.0175249246,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,37,3,4391.54324418491,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,37,4,3377.25804694313,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,37,5,8569.82994903587,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,37,6,1837.73174496507,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,37,7,0.671552747471809,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP245,38,2,2.55797471651125,Annual herb deserts
+robiPse,2041-2070SSP245,38,3,7.67400660081577,Annual herb deserts
+robiPse,2041-2070SSP245,39,2,350.980762008912,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP245,39,3,0.725244492024899,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP245,40,2,911.837856758158,Subtropical and tropical grasslands
+robiPse,2041-2070SSP245,40,3,357.697712489399,Subtropical and tropical grasslands
+robiPse,2041-2070SSP245,40,4,138.27877126296,Subtropical and tropical grasslands
+robiPse,2041-2070SSP245,40,5,29.4452246579208,Subtropical and tropical grasslands
+robiPse,2041-2070SSP245,41,2,9259.48396178152,Temperate grasslands
+robiPse,2041-2070SSP245,41,3,8943.73728252934,Temperate grasslands
+robiPse,2041-2070SSP245,41,4,8465.98805500839,Temperate grasslands
+robiPse,2041-2070SSP245,41,5,14540.9289496186,Temperate grasslands
+robiPse,2041-2070SSP245,41,6,2716.86922136782,Temperate grasslands
+robiPse,2041-2070SSP245,41,7,20.8305332193055,Temperate grasslands
+robiPse,2041-2070SSP245,43,2,505.157686467069,High-cold marshes
+robiPse,2041-2070SSP245,44,2,2393.36925781428,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,44,3,898.802852295066,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,44,4,340.116062117371,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,44,5,161.046906014484,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,44,6,13.9213882995763,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP245,45,2,3.96691032234669,Subalpine needleleaf evergreen scrubs
+robiPse,2041-2070SSP245,46,2,950.856149279041,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP245,46,3,58.6122191522966,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP245,46,4,8.53900653415871,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP245,47,2,1553.11085442205,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP245,47,3,485.715701886242,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP245,47,4,231.068606627604,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP245,47,5,165.044938610671,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP245,47,6,15.0442549660029,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP245,49,2,284.32907220986,Broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP245,49,3,2.87931354700136,Broadleaf evergreen forests in subtropical zone
+robiPse,2071-2100SSP245,1,2,3045.19701736116,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP245,1,3,247.373308941358,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP245,1,4,3.49535305199957,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP245,2,2,24530.7353946431,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP245,2,3,2966.11595084528,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP245,2,4,2085.99006814799,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP245,2,5,1282.1148041699,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP245,2,6,80.6150625281048,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP245,3,2,103264.184880642,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,3,3,35636.356836366,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,3,4,26088.4947420699,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,3,5,19634.9041707249,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,3,6,5190.72796123377,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,3,7,1.99044499080944,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP245,4,2,11072.2554635521,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP245,4,3,1654.81239973396,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP245,4,4,50.4489023291459,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP245,5,2,25763.3819450574,Grass and forb meadows
+robiPse,2071-2100SSP245,5,3,5074.80309492424,Grass and forb meadows
+robiPse,2071-2100SSP245,5,4,1772.33770300313,Grass and forb meadows
+robiPse,2071-2100SSP245,5,5,2616.64714828456,Grass and forb meadows
+robiPse,2071-2100SSP245,5,6,600.266895880321,Grass and forb meadows
+robiPse,2071-2100SSP245,5,7,5.32163780095196,Grass and forb meadows
+robiPse,2071-2100SSP245,6,2,13573.3622263174,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP245,6,3,803.500686203635,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP245,6,4,228.426530704792,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP245,6,5,153.476499216526,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP245,7,2,26655.1730471748,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,7,3,14774.2267172832,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,7,4,16508.0281740613,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,7,5,17385.3356400001,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,7,6,3919.79171327953,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,7,7,21.8588256655107,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP245,8,2,59767.1183612022,Rare / original raster odd value
+robiPse,2071-2100SSP245,8,3,16321.1255816418,Rare / original raster odd value
+robiPse,2071-2100SSP245,8,4,9571.07617967734,Rare / original raster odd value
+robiPse,2071-2100SSP245,8,5,9073.37943415041,Rare / original raster odd value
+robiPse,2071-2100SSP245,8,6,1092.99754175573,Rare / original raster odd value
+robiPse,2071-2100SSP245,8,7,2.64710473343515,Rare / original raster odd value
+robiPse,2071-2100SSP245,9,2,8994.94298574631,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP245,9,3,3274.49674744207,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP245,9,4,1497.80561395652,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP245,9,5,933.186537361659,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP245,10,2,3883.30099836408,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP245,10,3,540.186623666255,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP245,10,4,124.245973716533,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP245,10,5,35.2677795966473,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP245,11,2,9694.89673314902,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP245,11,3,3760.05827035588,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP245,11,4,2044.45878109986,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP245,11,5,1266.18255482788,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP245,11,6,373.365316387936,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP245,12,2,85618.5832984463,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,12,3,32851.3165082535,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,12,4,11094.2086683929,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,12,5,8607.338976246,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,12,6,3719.83208512329,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,12,7,94.0388921926413,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP245,13,2,48887.4991572851,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,13,3,20468.1173756772,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,13,4,8476.56091591885,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,13,5,6565.3532958789,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,13,6,2063.57849240921,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,13,7,31.9556764638901,Temperate tufted grass steppes
+robiPse,2071-2100SSP245,14,2,2188.99869750028,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP245,14,3,389.785998742617,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP245,14,4,229.530253536983,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP245,14,5,115.221130289574,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP245,14,6,29.9757334209075,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP245,15,2,10529.3873310654,Grass and forb halophytic meadows
+robiPse,2071-2100SSP245,15,3,1375.51587349966,Grass and forb halophytic meadows
+robiPse,2071-2100SSP245,15,4,4.40810955817509,Grass and forb halophytic meadows
+robiPse,2071-2100SSP245,16,2,3540.70931769108,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP245,16,3,135.448490375606,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP245,16,4,2.87811268898201,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP245,18,2,3013.22130842273,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP245,18,3,366.780704022784,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP245,18,4,32.45029071351,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP245,18,5,12.8304113096752,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP245,19,2,189.313327835177,No vegetation
+robiPse,2071-2100SSP245,19,3,37.1283302304983,No vegetation
+robiPse,2071-2100SSP245,20,2,0.738205906031609,Alpine sparse vegetation
+robiPse,2071-2100SSP245,21,2,82.9649975025325,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2071-2100SSP245,21,3,6.35899468444061,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2071-2100SSP245,22,2,1823.26591065924,Alpine cushion vegetation
+robiPse,2071-2100SSP245,22,3,16.9908810954847,Alpine cushion vegetation
+robiPse,2071-2100SSP245,22,4,1.75504483204269,Alpine cushion vegetation
+robiPse,2071-2100SSP245,23,2,72.8548065844259,Shrub deserts
+robiPse,2071-2100SSP245,23,3,1.35263483296633,Shrub deserts
+robiPse,2071-2100SSP245,23,4,1.35240745668316,Shrub deserts
+robiPse,2071-2100SSP245,23,5,18.25514301651,Shrub deserts
+robiPse,2071-2100SSP245,23,6,4.05175817811489,Shrub deserts
+robiPse,2071-2100SSP245,24,2,3814.45114671927,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2071-2100SSP245,25,2,8160.87072563313,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP245,25,3,140.844057294123,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP245,25,4,12.40459727034,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP245,25,5,7.15665432540131,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP245,26,2,93.1590283996654,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,26,3,26.3800313611636,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,26,4,18.4094838986564,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,26,5,6.37216969835043,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,27,2,59036.6761304868,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP245,27,3,17668.0133441319,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP245,27,4,10856.2906596258,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP245,27,5,5614.68403872719,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP245,27,6,967.590591262425,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP245,28,2,1742.3464117391,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP245,28,3,708.207954718403,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP245,28,4,365.181080633525,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP245,28,5,78.2474867010384,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP245,28,6,43.628284899272,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP245,30,2,3714.88465178211,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP245,30,3,1672.43312612512,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP245,30,4,557.973069200693,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP245,30,5,424.137258283792,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP245,30,6,105.346377220434,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP245,31,2,607.873560368559,Grass and Carex spp. high-cold steppes
+robiPse,2071-2100SSP245,31,3,4.04506496144772,Grass and Carex spp. high-cold steppes
+robiPse,2071-2100SSP245,32,2,395.439210755176,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2071-2100SSP245,32,3,7.69981488850117,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2071-2100SSP245,33,2,56111.1462076664,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP245,33,3,39686.697122953,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP245,33,4,41653.1050549843,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP245,33,5,27125.6152435904,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP245,33,6,5136.36030742209,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP245,34,2,378.926010197208,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP245,34,3,13.6008370866504,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP245,34,4,7.15191182350636,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP245,34,5,24.1793836641841,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP245,35,2,433.17261015374,Steppe shrub deserts
+robiPse,2071-2100SSP245,36,2,411.737935747281,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2071-2100SSP245,36,3,154.187226223528,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2071-2100SSP245,36,4,25.9259375223727,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2071-2100SSP245,37,2,9701.88537232358,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP245,37,3,3397.25063749877,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP245,37,4,3404.98717696484,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP245,37,5,6093.7701888764,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP245,37,6,1619.37276666084,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP245,38,2,10.231981317327,Annual herb deserts
+robiPse,2071-2100SSP245,39,2,69.2374695382328,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2071-2100SSP245,40,2,505.903925301581,Subtropical and tropical grasslands
+robiPse,2071-2100SSP245,40,3,149.132778716832,Subtropical and tropical grasslands
+robiPse,2071-2100SSP245,40,4,69.6386987629633,Subtropical and tropical grasslands
+robiPse,2071-2100SSP245,40,5,0.718022494528294,Subtropical and tropical grasslands
+robiPse,2071-2100SSP245,41,2,9105.32347279697,Temperate grasslands
+robiPse,2071-2100SSP245,41,3,7805.47645958381,Temperate grasslands
+robiPse,2071-2100SSP245,41,4,8025.9812127467,Temperate grasslands
+robiPse,2071-2100SSP245,41,5,10037.262759144,Temperate grasslands
+robiPse,2071-2100SSP245,41,6,1851.53411579254,Temperate grasslands
+robiPse,2071-2100SSP245,41,7,1.33941625076151,Temperate grasslands
+robiPse,2071-2100SSP245,43,2,416.743735804539,High-cold marshes
+robiPse,2071-2100SSP245,44,2,1289.08925726077,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,44,3,591.751171853586,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,44,4,235.057943117933,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,44,5,13.2253228641825,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,44,6,34.1180726460328,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP245,45,2,8.64448997735405,Subalpine needleleaf evergreen scrubs
+robiPse,2071-2100SSP245,46,2,716.211037938848,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP245,46,3,61.2263610357003,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP245,46,4,3.56063838606787,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP245,47,2,905.837052546933,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP245,47,3,319.234684888323,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP245,47,4,223.945785699218,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP245,47,5,40.119727869204,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP245,49,2,134.393552270947,Broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP585,1,2,1915.32563283984,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP585,1,3,455.334326429267,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP585,1,4,2.10786303745556,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2011-2040SSP585,2,2,18543.937243519,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP585,2,3,2608.82601720745,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP585,2,4,2541.55505749632,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP585,2,5,729.657567927653,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP585,2,6,106.064818861684,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2011-2040SSP585,3,2,114880.336796773,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP585,3,3,36477.5597776519,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP585,3,4,34394.6620867902,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP585,3,5,23303.0799626426,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP585,3,6,9051.48682215945,Broadleaf deciduous forests in temperate zone
+robiPse,2011-2040SSP585,4,2,11494.6294784342,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP585,4,3,2333.65889157418,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP585,4,4,72.8554752467356,"Grass, Carex and forb swamp meadows"
+robiPse,2011-2040SSP585,5,2,22980.3768613033,Grass and forb meadows
+robiPse,2011-2040SSP585,5,3,5845.05307823561,Grass and forb meadows
+robiPse,2011-2040SSP585,5,4,1974.11278010027,Grass and forb meadows
+robiPse,2011-2040SSP585,5,5,2462.27391370091,Grass and forb meadows
+robiPse,2011-2040SSP585,5,6,514.688621650183,Grass and forb meadows
+robiPse,2011-2040SSP585,6,2,12166.4202233978,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP585,6,3,841.992194245519,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP585,6,4,288.547578055852,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP585,6,5,38.164002303915,Cold-temperate and temperate marshes
+robiPse,2011-2040SSP585,7,2,29297.4263297801,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,7,3,17062.373481461,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,7,4,25715.9054614435,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,7,5,23620.0037894976,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,7,6,4825.29837004847,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,7,7,1.34417631695795,Deciduous scrubs in temperate zone
+robiPse,2011-2040SSP585,8,2,59167.4003501225,Rare / original raster odd value
+robiPse,2011-2040SSP585,8,3,26184.7257297421,Rare / original raster odd value
+robiPse,2011-2040SSP585,8,4,10904.9512584422,Rare / original raster odd value
+robiPse,2011-2040SSP585,8,5,5928.04069059728,Rare / original raster odd value
+robiPse,2011-2040SSP585,8,6,655.834668838969,Rare / original raster odd value
+robiPse,2011-2040SSP585,9,2,8891.69480208286,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP585,9,3,3367.25845081013,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP585,9,4,1328.81261934983,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP585,9,5,81.0733104756379,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP585,9,6,3.78796141946554,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2011-2040SSP585,10,2,5049.29077778694,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP585,10,3,570.550714555086,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP585,10,4,193.590022172479,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP585,10,5,20.6565127245626,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2011-2040SSP585,11,2,12910.8897494493,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP585,11,3,7245.35745013797,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP585,11,4,2189.72179869303,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP585,11,5,867.33157818639,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP585,11,6,222.834182866803,Temperate grass and forb meadow steppes
+robiPse,2011-2040SSP585,12,2,83592.0908395458,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,12,3,34465.5074190908,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,12,4,17772.8153904016,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,12,5,6950.21312820227,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,12,6,1266.00925324206,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,12,7,8.74503742462683,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2011-2040SSP585,13,2,53724.7331611637,Temperate tufted grass steppes
+robiPse,2011-2040SSP585,13,3,22619.7853473954,Temperate tufted grass steppes
+robiPse,2011-2040SSP585,13,4,9837.73252078074,Temperate tufted grass steppes
+robiPse,2011-2040SSP585,13,5,4861.33123983492,Temperate tufted grass steppes
+robiPse,2011-2040SSP585,13,6,946.616885989156,Temperate tufted grass steppes
+robiPse,2011-2040SSP585,14,2,2004.98379185762,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP585,14,3,493.223074093439,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP585,14,4,185.933958381948,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP585,14,5,132.789856132292,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP585,14,6,3.25958462370205,Microphyllous deciduous woodlands in temperate zone
+robiPse,2011-2040SSP585,15,2,9020.52677239397,Grass and forb halophytic meadows
+robiPse,2011-2040SSP585,15,3,1936.97300101575,Grass and forb halophytic meadows
+robiPse,2011-2040SSP585,15,4,21.8297318889613,Grass and forb halophytic meadows
+robiPse,2011-2040SSP585,16,2,3143.7291759542,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP585,16,3,102.215242034976,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP585,16,4,11.5143191651983,Kobresia spp. and forb high-cold meadows
+robiPse,2011-2040SSP585,18,2,3089.43388597924,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP585,18,3,290.434616315808,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP585,18,4,63.3484913872042,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP585,18,5,9.49671373336077,Subalpine broadleaf deciduous scrubs
+robiPse,2011-2040SSP585,19,2,301.047442065586,No vegetation
+robiPse,2011-2040SSP585,19,3,23.2320121428618,No vegetation
+robiPse,2011-2040SSP585,19,4,15.2676804342837,No vegetation
+robiPse,2011-2040SSP585,21,2,550.242639231455,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2011-2040SSP585,21,3,50.6587840874491,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2011-2040SSP585,22,2,1834.133673321,Alpine cushion vegetation
+robiPse,2011-2040SSP585,22,3,53.1864069395876,Alpine cushion vegetation
+robiPse,2011-2040SSP585,23,2,46.1358231275578,Shrub deserts
+robiPse,2011-2040SSP585,23,3,0.675217049179077,Shrub deserts
+robiPse,2011-2040SSP585,23,4,4.05555217045498,Shrub deserts
+robiPse,2011-2040SSP585,23,5,10.8121242905054,Shrub deserts
+robiPse,2011-2040SSP585,23,6,9.46904997413492,Shrub deserts
+robiPse,2011-2040SSP585,24,2,2898.20762734734,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2011-2040SSP585,24,3,11.4803547573543,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2011-2040SSP585,25,2,3893.32576979189,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP585,25,3,1079.3557314535,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP585,25,4,25.9993459699745,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2011-2040SSP585,26,2,368.563967400138,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,26,3,116.598722354291,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,26,4,10.2142012862039,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,27,2,79071.0318842103,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP585,27,3,31223.3358037203,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP585,27,4,27905.4329062632,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP585,27,5,9725.17374858838,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP585,27,6,2009.77078507166,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2011-2040SSP585,28,2,3372.08566377451,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP585,28,3,1161.87596664257,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP585,28,4,903.837628184537,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP585,28,5,35.1129351831007,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP585,28,6,9.80986850672579,Broadleaf deciduous forests in subtropical zone
+robiPse,2011-2040SSP585,29,2,45.7157213915086,Dwarf semi-arboreous deserts
+robiPse,2011-2040SSP585,30,2,4212.84301517115,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP585,30,3,1512.6038197418,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP585,30,4,1989.54212816514,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP585,30,5,666.467268100892,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP585,30,6,76.9157409175921,Needleleaf forests in subtropical zone
+robiPse,2011-2040SSP585,31,2,912.877523071053,Grass and Carex spp. high-cold steppes
+robiPse,2011-2040SSP585,32,2,72.9598106535606,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2011-2040SSP585,32,3,5.80271344825411,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2011-2040SSP585,33,2,44001.9211435102,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP585,33,3,40156.3085958134,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP585,33,4,40695.3750708726,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP585,33,5,33774.5066624719,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP585,33,6,6857.8030603076,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2011-2040SSP585,34,2,382.135135236743,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP585,34,3,20.0727951229825,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP585,34,4,19.3591264771652,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP585,34,5,23.4639893286114,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2011-2040SSP585,35,2,151.698365989103,Steppe shrub deserts
+robiPse,2011-2040SSP585,36,2,1082.87025980386,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP585,36,3,499.252069063085,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP585,36,4,240.941107104169,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP585,36,5,7.89042860248804,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2011-2040SSP585,37,2,30658.2649135503,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP585,37,3,12867.9485575879,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP585,37,4,12196.9701876653,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP585,37,5,9029.00647600834,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP585,37,6,2138.16039443241,Needleleaf forests in temperate zone
+robiPse,2011-2040SSP585,38,3,10.231981317327,Annual herb deserts
+robiPse,2011-2040SSP585,39,2,718.215953785558,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP585,39,3,68.8767937803731,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP585,40,2,1587.7295382978,Subtropical and tropical grasslands
+robiPse,2011-2040SSP585,40,3,803.825873046852,Subtropical and tropical grasslands
+robiPse,2011-2040SSP585,40,4,449.642351792804,Subtropical and tropical grasslands
+robiPse,2011-2040SSP585,40,5,48.0652907764988,Subtropical and tropical grasslands
+robiPse,2011-2040SSP585,41,2,6052.14616248828,Temperate grasslands
+robiPse,2011-2040SSP585,41,3,10539.7373402669,Temperate grasslands
+robiPse,2011-2040SSP585,41,4,12679.7445488221,Temperate grasslands
+robiPse,2011-2040SSP585,41,5,17353.9308043314,Temperate grasslands
+robiPse,2011-2040SSP585,41,6,2844.47840182147,Temperate grasslands
+robiPse,2011-2040SSP585,43,2,452.723741752912,High-cold marshes
+robiPse,2011-2040SSP585,44,2,3910.32396098244,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,44,3,1622.46217467443,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,44,4,866.551709198722,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,44,5,206.165069998332,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,44,6,72.6675115657301,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2011-2040SSP585,45,2,5.3095804974575,Subalpine needleleaf evergreen scrubs
+robiPse,2011-2040SSP585,46,2,1189.0137693413,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP585,46,3,71.3444137432733,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP585,46,4,25.6868683238416,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2011-2040SSP585,47,2,2800.46703390803,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP585,47,3,955.031300189116,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP585,47,4,294.944368264106,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP585,47,5,219.566987620829,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP585,47,6,88.5386375759645,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2011-2040SSP585,49,2,572.222652008523,Broadleaf evergreen forests in subtropical zone
+robiPse,2011-2040SSP585,49,3,28.9181065573063,Broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP585,1,2,2737.35071971747,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP585,1,3,347.732574842868,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP585,1,4,3.49535305199957,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2041-2070SSP585,2,2,21282.4087659598,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP585,2,3,2797.43868801262,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP585,2,4,1927.57771051931,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP585,2,5,1375.87208754267,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP585,2,6,79.2367654640794,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2041-2070SSP585,3,2,103564.889366154,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,3,3,33566.5509887643,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,3,4,26322.1645850573,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,3,5,21404.0037147295,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,3,6,5607.50840773889,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,3,7,2.00642535022163,Broadleaf deciduous forests in temperate zone
+robiPse,2041-2070SSP585,4,2,9904.57648372965,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP585,4,3,1572.70537108685,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP585,4,4,62.3067101989036,"Grass, Carex and forb swamp meadows"
+robiPse,2041-2070SSP585,5,2,22958.5268055443,Grass and forb meadows
+robiPse,2041-2070SSP585,5,3,4835.18641862824,Grass and forb meadows
+robiPse,2041-2070SSP585,5,4,1743.95842077886,Grass and forb meadows
+robiPse,2041-2070SSP585,5,5,2515.68094710506,Grass and forb meadows
+robiPse,2041-2070SSP585,5,6,572.7279178647,Grass and forb meadows
+robiPse,2041-2070SSP585,5,7,1.99245006676292,Grass and forb meadows
+robiPse,2041-2070SSP585,6,2,11231.0040854037,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP585,6,3,771.47236050637,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP585,6,4,225.591950229794,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP585,6,5,143.951202714878,Cold-temperate and temperate marshes
+robiPse,2041-2070SSP585,7,2,27438.295332362,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,7,3,15355.4755675825,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,7,4,17000.6759330747,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,7,5,18238.8754426132,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,7,6,3882.85858098713,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,7,7,26.6092814580607,Deciduous scrubs in temperate zone
+robiPse,2041-2070SSP585,8,2,56616.9648095296,Rare / original raster odd value
+robiPse,2041-2070SSP585,8,3,16968.1811612776,Rare / original raster odd value
+robiPse,2041-2070SSP585,8,4,9556.54190534401,Rare / original raster odd value
+robiPse,2041-2070SSP585,8,5,8881.86657717992,Rare / original raster odd value
+robiPse,2041-2070SSP585,8,6,1190.83102981299,Rare / original raster odd value
+robiPse,2041-2070SSP585,8,7,3.97230564336634,Rare / original raster odd value
+robiPse,2041-2070SSP585,9,2,9108.30708853236,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP585,9,3,3128.08594108528,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP585,9,4,1488.49043540764,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP585,9,5,977.616362262918,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2041-2070SSP585,10,2,4280.31102116274,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP585,10,3,604.974100818582,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP585,10,4,158.480075054252,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP585,10,5,28.5043643763833,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2041-2070SSP585,11,2,9245.86979113705,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP585,11,3,4439.24554983556,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP585,11,4,1965.48075481796,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP585,11,5,962.08472375894,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP585,11,6,292.709905892469,Temperate grass and forb meadow steppes
+robiPse,2041-2070SSP585,12,2,85754.1690723289,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,12,3,32101.9131389742,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,12,4,11468.6096251585,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,12,5,8378.4509050012,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,12,6,4036.29586330261,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,12,7,87.2907564548035,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2041-2070SSP585,13,2,50128.2722644775,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,13,3,21080.5678431839,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,13,4,9170.71542855778,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,13,5,5411.28867652281,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,13,6,2210.12213993041,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,13,7,37.9146898796649,Temperate tufted grass steppes
+robiPse,2041-2070SSP585,14,2,1730.64899558605,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP585,14,3,387.034253938806,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP585,14,4,204.800944919337,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP585,14,5,148.486071693039,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP585,14,6,41.0536685851526,Microphyllous deciduous woodlands in temperate zone
+robiPse,2041-2070SSP585,15,2,10639.4920704321,Grass and forb halophytic meadows
+robiPse,2041-2070SSP585,15,3,1283.80945032115,Grass and forb halophytic meadows
+robiPse,2041-2070SSP585,15,4,17.4973677120948,Grass and forb halophytic meadows
+robiPse,2041-2070SSP585,16,2,3978.52599558985,Kobresia spp. and forb high-cold meadows
+robiPse,2041-2070SSP585,16,3,126.915104325481,Kobresia spp. and forb high-cold meadows
+robiPse,2041-2070SSP585,16,4,2.87857978364658,Kobresia spp. and forb high-cold meadows
+robiPse,2041-2070SSP585,18,2,3238.81619304829,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP585,18,3,365.29697032545,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP585,18,4,39.0829585078578,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP585,18,5,15.4977262610149,Subalpine broadleaf deciduous scrubs
+robiPse,2041-2070SSP585,19,2,230.198678241284,No vegetation
+robiPse,2041-2070SSP585,19,3,8.5790144306674,No vegetation
+robiPse,2041-2070SSP585,21,2,220.476823677614,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2041-2070SSP585,21,3,6.93762686388302,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2041-2070SSP585,22,2,1820.37330611647,Alpine cushion vegetation
+robiPse,2041-2070SSP585,22,3,18.7438403895445,Alpine cushion vegetation
+robiPse,2041-2070SSP585,23,2,47.5528013641715,Shrub deserts
+robiPse,2041-2070SSP585,23,3,1.35263483296633,Shrub deserts
+robiPse,2041-2070SSP585,23,4,0.676279525269508,Shrub deserts
+robiPse,2041-2070SSP585,23,5,17.5811407764149,Shrub deserts
+robiPse,2041-2070SSP585,23,6,5.40188834962368,Shrub deserts
+robiPse,2041-2070SSP585,24,2,3521.35935031472,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2041-2070SSP585,25,2,7198.90947913909,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP585,25,3,301.711028311583,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP585,25,4,18.8651138534122,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2041-2070SSP585,26,2,157.830569881407,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,26,3,46.5154336974082,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,26,4,12.0368981910906,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,27,2,62664.7125637007,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP585,27,3,17641.0009687642,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP585,27,4,10928.5854638491,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP585,27,5,6258.9831254386,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP585,27,6,860.690241310929,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2041-2070SSP585,28,2,1992.17363099789,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP585,28,3,870.873955274173,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP585,28,4,410.051324214896,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP585,28,5,36.6096256726384,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP585,28,6,43.588432866013,Broadleaf deciduous forests in subtropical zone
+robiPse,2041-2070SSP585,30,2,3709.8295694785,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP585,30,3,1686.97440846938,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP585,30,4,751.667367004217,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP585,30,5,446.520312634494,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP585,30,6,129.708552197442,Needleleaf forests in subtropical zone
+robiPse,2041-2070SSP585,31,2,618.72556087918,Grass and Carex spp. high-cold steppes
+robiPse,2041-2070SSP585,31,3,2.68881622714233,Grass and Carex spp. high-cold steppes
+robiPse,2041-2070SSP585,32,2,281.200953779004,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2041-2070SSP585,32,3,39.7877453736796,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2041-2070SSP585,33,2,56289.4721526922,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP585,33,3,38657.5788654846,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP585,33,4,44649.2060549242,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP585,33,5,24327.0799200561,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP585,33,6,4781.08076410999,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2041-2070SSP585,34,2,377.979773075376,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP585,34,3,18.0903591615839,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP585,34,4,7.86703529420281,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP585,34,5,24.1793836641841,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2041-2070SSP585,35,2,256.752859064691,Steppe shrub deserts
+robiPse,2041-2070SSP585,36,2,613.163597258021,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP585,36,3,201.196356529171,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP585,36,4,40.76371569274,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2041-2070SSP585,37,2,10833.5186665681,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP585,37,3,3349.0518592508,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP585,37,4,3180.28815591862,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP585,37,5,6734.1255042698,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP585,37,6,1767.86346685004,Needleleaf forests in temperate zone
+robiPse,2041-2070SSP585,38,2,10.231981317327,Annual herb deserts
+robiPse,2041-2070SSP585,39,2,160.836511294819,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP585,40,2,689.080039579877,Subtropical and tropical grasslands
+robiPse,2041-2070SSP585,40,3,179.311681207346,Subtropical and tropical grasslands
+robiPse,2041-2070SSP585,40,4,53.1286856875878,Subtropical and tropical grasslands
+robiPse,2041-2070SSP585,40,5,7.18082827065706,Subtropical and tropical grasslands
+robiPse,2041-2070SSP585,40,6,0.71795539560461,Subtropical and tropical grasslands
+robiPse,2041-2070SSP585,41,2,9745.81681557198,Temperate grasslands
+robiPse,2041-2070SSP585,41,3,7975.17860057497,Temperate grasslands
+robiPse,2041-2070SSP585,41,4,7835.39015097909,Temperate grasslands
+robiPse,2041-2070SSP585,41,5,10590.4631088039,Temperate grasslands
+robiPse,2041-2070SSP585,41,6,2199.37554654545,Temperate grasslands
+robiPse,2041-2070SSP585,41,7,2.69477718306828,Temperate grasslands
+robiPse,2041-2070SSP585,43,2,439.184344228098,High-cold marshes
+robiPse,2041-2070SSP585,44,2,1489.42657019487,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,44,3,636.446717449079,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,44,4,259.740149217301,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,44,5,47.0309446497989,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,44,6,40.382809151814,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2041-2070SSP585,45,2,16.8300448182635,Subalpine needleleaf evergreen scrubs
+robiPse,2041-2070SSP585,46,2,864.884316346046,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP585,46,3,57.1173815122929,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP585,46,4,8.54086849655676,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2041-2070SSP585,47,2,1085.81548970208,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP585,47,3,338.536815145228,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP585,47,4,190.308034792584,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP585,47,5,83.203745546422,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP585,47,6,2.15292606922245,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2041-2070SSP585,49,2,185.139278927678,Broadleaf evergreen forests in subtropical zone
+robiPse,2041-2070SSP585,49,3,2.87918015912294,Broadleaf evergreen forests in subtropical zone
+robiPse,2071-2100SSP585,1,2,2544.30327101696,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP585,1,3,577.725564548725,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP585,1,4,33.6845210708904,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP585,1,5,1.40635331698132,One year one ripe fields with cold-tolerant crops of short growth duration
+robiPse,2071-2100SSP585,2,2,21664.7446735781,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP585,2,3,2628.18788955006,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP585,2,4,2377.77326949053,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP585,2,5,563.404125383682,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP585,2,6,40.6607049277558,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+robiPse,2071-2100SSP585,3,2,72904.6999112602,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP585,3,3,36476.9682044977,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP585,3,4,20260.5606872041,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP585,3,5,5558.29990737581,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP585,3,6,928.639072837561,Broadleaf deciduous forests in temperate zone
+robiPse,2071-2100SSP585,4,2,8901.60453489208,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP585,4,3,1749.04363247321,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP585,4,4,40.0907365083723,"Grass, Carex and forb swamp meadows"
+robiPse,2071-2100SSP585,5,2,19162.735483165,Grass and forb meadows
+robiPse,2071-2100SSP585,5,3,4731.26507711284,Grass and forb meadows
+robiPse,2071-2100SSP585,5,4,1634.13926677369,Grass and forb meadows
+robiPse,2071-2100SSP585,5,5,1982.47311784,Grass and forb meadows
+robiPse,2071-2100SSP585,5,6,293.747644571586,Grass and forb meadows
+robiPse,2071-2100SSP585,5,7,5.84431650593186,Grass and forb meadows
+robiPse,2071-2100SSP585,6,2,10634.6541885245,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP585,6,3,905.659942576293,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP585,6,4,408.758918413494,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP585,6,5,65.5149058421631,Cold-temperate and temperate marshes
+robiPse,2071-2100SSP585,7,2,24831.6611870634,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP585,7,3,13371.3957492996,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP585,7,4,10415.3404485841,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP585,7,5,6349.85620674702,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP585,7,6,1113.14523621381,Deciduous scrubs in temperate zone
+robiPse,2071-2100SSP585,8,2,39877.7876927109,Rare / original raster odd value
+robiPse,2071-2100SSP585,8,3,10268.4583439826,Rare / original raster odd value
+robiPse,2071-2100SSP585,8,4,11603.0545017862,Rare / original raster odd value
+robiPse,2071-2100SSP585,8,5,5272.27744246158,Rare / original raster odd value
+robiPse,2071-2100SSP585,8,6,351.353628482334,Rare / original raster odd value
+robiPse,2071-2100SSP585,9,2,7042.54462243907,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP585,9,3,1728.34939255698,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP585,9,4,2291.82807987655,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP585,9,5,1474.04485702649,Needleleaf and deciduous broadleaf mixed forests in temperate zone
+robiPse,2071-2100SSP585,10,2,5322.72825526959,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP585,10,3,423.268334893175,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP585,10,4,111.250262494283,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP585,10,5,59.0030544055009,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP585,10,6,4.03270480300617,Needleleaf forests on mountains in subtropical and tropical zones
+robiPse,2071-2100SSP585,11,2,6681.80244158927,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,11,3,2383.9628201147,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,11,4,632.481017996698,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,11,5,352.478715467091,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,11,6,86.2355942307072,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,11,7,1.9480786206789,Temperate grass and forb meadow steppes
+robiPse,2071-2100SSP585,12,2,72386.9031561185,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP585,12,3,16321.2165564758,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP585,12,4,7616.09730214362,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP585,12,5,4540.92003616035,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP585,12,6,1067.34190712948,One year one ripe grain fields and cold-tolerant economic crop fields
+robiPse,2071-2100SSP585,13,2,45719.1838006263,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,13,3,13418.3664296502,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,13,4,5812.6148221601,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,13,5,3333.1096505318,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,13,6,968.347470800671,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,13,7,11.0493936719203,Temperate tufted grass steppes
+robiPse,2071-2100SSP585,14,2,2569.98306309445,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,14,3,384.051925576837,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,14,4,127.429959735867,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,14,5,81.3312524332257,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,14,6,26.0415053883882,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,14,7,1.3064333002615,Microphyllous deciduous woodlands in temperate zone
+robiPse,2071-2100SSP585,15,2,7728.16533714275,Grass and forb halophytic meadows
+robiPse,2071-2100SSP585,15,3,306.507066263639,Grass and forb halophytic meadows
+robiPse,2071-2100SSP585,15,4,1.94095960887051,Grass and forb halophytic meadows
+robiPse,2071-2100SSP585,15,5,14.8182789324217,Grass and forb halophytic meadows
+robiPse,2071-2100SSP585,15,6,0.647580916634083,Grass and forb halophytic meadows
+robiPse,2071-2100SSP585,16,2,7410.28888742226,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP585,16,3,216.322453415033,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP585,16,4,9.94313353156138,Kobresia spp. and forb high-cold meadows
+robiPse,2071-2100SSP585,17,2,2.55451111558008,Alpine tundra
+robiPse,2071-2100SSP585,18,2,3297.75659681181,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP585,18,3,520.000810109217,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP585,18,4,46.066623511581,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP585,18,5,11.5406075785351,Subalpine broadleaf deciduous scrubs
+robiPse,2071-2100SSP585,19,2,217.488362184251,No vegetation
+robiPse,2071-2100SSP585,19,3,17.8696514628148,No vegetation
+robiPse,2071-2100SSP585,20,2,33.4000526896615,Alpine sparse vegetation
+robiPse,2071-2100SSP585,21,2,98.9579937411198,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2071-2100SSP585,21,3,8.67352338958073,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+robiPse,2071-2100SSP585,22,2,1463.32514416403,Alpine cushion vegetation
+robiPse,2071-2100SSP585,22,3,5.26513449612808,Alpine cushion vegetation
+robiPse,2071-2100SSP585,23,2,141.520162881604,Shrub deserts
+robiPse,2071-2100SSP585,23,3,7.43406649827576,Shrub deserts
+robiPse,2071-2100SSP585,23,4,3.38033551258564,Shrub deserts
+robiPse,2071-2100SSP585,24,2,2031.07174018456,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2071-2100SSP585,24,3,19.0158544267449,Semi-shrub and dwarf semi-shrub deserts
+robiPse,2071-2100SSP585,25,2,8203.84635212415,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP585,25,3,143.407306481987,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP585,25,4,15.3132340310545,Temperate tufted low grass and nano-semi-shrub desert steppes
+robiPse,2071-2100SSP585,26,2,48.970668957511,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,26,3,11.4500978550687,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,26,5,31.1547936868009,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,26,6,7.08016546724319,Bamboo forests and scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,27,2,36383.748399664,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP585,27,3,12211.1632390293,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP585,27,4,7244.68593115409,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP585,27,5,475.018711490583,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP585,27,6,181.986889994795,Two years three ripes or one year two ripes grain fields and deciduous orchards
+robiPse,2071-2100SSP585,28,2,1254.86868954255,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP585,28,3,185.949121038718,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP585,28,4,153.777716324381,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP585,28,5,196.060991314858,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP585,28,6,30.451016047112,Broadleaf deciduous forests in subtropical zone
+robiPse,2071-2100SSP585,30,2,2376.27078304376,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP585,30,3,678.051867855618,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP585,30,4,489.41638611775,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP585,30,5,271.491058364619,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP585,30,6,123.024948527961,Needleleaf forests in subtropical zone
+robiPse,2071-2100SSP585,31,2,1915.8634222357,Grass and Carex spp. high-cold steppes
+robiPse,2071-2100SSP585,31,3,4.13432400680351,Grass and Carex spp. high-cold steppes
+robiPse,2071-2100SSP585,32,2,206.881565252688,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2071-2100SSP585,32,3,4.8553000179534,Succulent halophytic dwarf semi-shrub deserts
+robiPse,2071-2100SSP585,33,2,55133.9721841553,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,33,3,31649.6738042112,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,33,4,21554.2594526848,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,33,5,8604.0619519745,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,33,6,3583.92015967182,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,33,7,0.649117403244972,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+robiPse,2071-2100SSP585,34,2,343.928764707873,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP585,34,3,15.5590817900977,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP585,34,4,17.8359612394624,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP585,34,5,0.715462013744354,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+robiPse,2071-2100SSP585,35,2,179.099973701027,Steppe shrub deserts
+robiPse,2071-2100SSP585,36,2,63.787663683374,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2071-2100SSP585,36,3,5.7266825211401,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+robiPse,2071-2100SSP585,37,2,5267.26676386422,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP585,37,3,4058.77260012179,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP585,37,4,3491.56064385465,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP585,37,5,2085.19468533927,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP585,37,6,374.491979233023,Needleleaf forests in temperate zone
+robiPse,2071-2100SSP585,39,2,6.51561716753626,Sclerophyllous broadleaf evergreen forests in subtropical zone
+robiPse,2071-2100SSP585,40,2,53.9886731561365,Subtropical and tropical grasslands
+robiPse,2071-2100SSP585,40,3,5.74444810763598,Subtropical and tropical grasslands
+robiPse,2071-2100SSP585,41,2,8979.78917111846,Temperate grasslands
+robiPse,2071-2100SSP585,41,3,6063.73613812406,Temperate grasslands
+robiPse,2071-2100SSP585,41,4,4735.14903769287,Temperate grasslands
+robiPse,2071-2100SSP585,41,5,3451.17280779599,Temperate grasslands
+robiPse,2071-2100SSP585,41,6,897.702363794861,Temperate grasslands
+robiPse,2071-2100SSP585,42,2,13.5724385302568,Cushion nano-semi-shrub high-cold deserts
+robiPse,2071-2100SSP585,43,2,434.649429527009,High-cold marshes
+robiPse,2071-2100SSP585,44,2,306.196566140439,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,44,3,116.891268644439,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+robiPse,2071-2100SSP585,45,2,3.5268791918478,Subalpine needleleaf evergreen scrubs
+robiPse,2071-2100SSP585,46,2,924.175120560893,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP585,46,3,68.7218797949667,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP585,46,4,12.8117934853778,Subalpine sclerophyllous broadleaf evergreen scrubs
+robiPse,2071-2100SSP585,47,2,185.649179667255,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP585,47,3,41.6418084958568,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP585,47,4,7.89797744093227,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP585,47,6,1.39478527681065,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+robiPse,2071-2100SSP585,49,2,19.5042723662992,Broadleaf evergreen forests in subtropical zone

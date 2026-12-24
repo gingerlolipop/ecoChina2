@@ -1,0 +1,1056 @@
+Species,scenario,reference_zone,n_suitable,area_km2,reference_name
+chamFor,normal,1,2,251.977425672008,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,normal,1,3,102.692922800345,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,normal,2,2,807.374690574047,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,normal,2,3,129.780889625659,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,normal,2,4,23.1976384800267,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,normal,2,5,1.52275296746254,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,normal,3,2,6453.74684539918,Broadleaf deciduous forests in temperate zone
+chamFor,normal,3,3,899.223051673876,Broadleaf deciduous forests in temperate zone
+chamFor,normal,3,4,278.033651169799,Broadleaf deciduous forests in temperate zone
+chamFor,normal,3,5,29.845423882843,Broadleaf deciduous forests in temperate zone
+chamFor,normal,3,6,5.09312489538574,Broadleaf deciduous forests in temperate zone
+chamFor,normal,4,2,135.875791085453,"Grass, Carex and forb swamp meadows"
+chamFor,normal,4,3,28.2392558933129,"Grass, Carex and forb swamp meadows"
+chamFor,normal,5,2,5286.21045248638,Grass and forb meadows
+chamFor,normal,5,3,4913.37437096298,Grass and forb meadows
+chamFor,normal,5,4,1309.96071039083,Grass and forb meadows
+chamFor,normal,5,5,71.4513687566247,Grass and forb meadows
+chamFor,normal,6,2,620.700573029862,Cold-temperate and temperate marshes
+chamFor,normal,6,3,236.453790252178,Cold-temperate and temperate marshes
+chamFor,normal,6,4,5.95926325202417,Cold-temperate and temperate marshes
+chamFor,normal,7,2,2635.15579783806,Deciduous scrubs in temperate zone
+chamFor,normal,7,3,2320.31666218664,Deciduous scrubs in temperate zone
+chamFor,normal,7,4,1098.57655701546,Deciduous scrubs in temperate zone
+chamFor,normal,7,5,81.4379355776701,Deciduous scrubs in temperate zone
+chamFor,normal,7,6,2.2035141939888,Deciduous scrubs in temperate zone
+chamFor,normal,8,2,45460.3167476357,Rare / original raster odd value
+chamFor,normal,8,3,27976.668906018,Rare / original raster odd value
+chamFor,normal,8,4,17674.4913752436,Rare / original raster odd value
+chamFor,normal,8,5,58.4359137019839,Rare / original raster odd value
+chamFor,normal,8,6,32.2514528444371,Rare / original raster odd value
+chamFor,normal,10,2,37878.4961594227,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,10,3,17482.6960883331,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,10,4,865.912323325064,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,10,5,315.697314036217,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,10,6,172.54467662099,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,10,7,10.9343606238418,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,normal,11,2,63.6559815726342,Temperate grass and forb meadow steppes
+chamFor,normal,13,2,4.96458123344088,Temperate tufted grass steppes
+chamFor,normal,15,2,28.1939903792915,Grass and forb halophytic meadows
+chamFor,normal,15,3,22.8273181754403,Grass and forb halophytic meadows
+chamFor,normal,16,2,3180.92875547974,Kobresia spp. and forb high-cold meadows
+chamFor,normal,16,3,1697.75284154656,Kobresia spp. and forb high-cold meadows
+chamFor,normal,16,4,129.470216809368,Kobresia spp. and forb high-cold meadows
+chamFor,normal,16,5,33.9606086999927,Kobresia spp. and forb high-cold meadows
+chamFor,normal,16,6,2.20651383960342,Kobresia spp. and forb high-cold meadows
+chamFor,normal,18,2,3594.75216793051,Subalpine broadleaf deciduous scrubs
+chamFor,normal,18,3,667.499756685128,Subalpine broadleaf deciduous scrubs
+chamFor,normal,18,4,66.6950468710184,Subalpine broadleaf deciduous scrubs
+chamFor,normal,18,5,29.3647224347687,Subalpine broadleaf deciduous scrubs
+chamFor,normal,18,6,8.80589299165821,Subalpine broadleaf deciduous scrubs
+chamFor,normal,19,2,50.015940370111,No vegetation
+chamFor,normal,19,3,2.24782870809031,No vegetation
+chamFor,normal,20,2,351.910667400573,Alpine sparse vegetation
+chamFor,normal,20,3,64.9662087836332,Alpine sparse vegetation
+chamFor,normal,21,2,194167.984832477,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,normal,21,3,85483.3391929818,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,normal,21,4,48621.7687400271,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,normal,21,5,794.937230427838,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,normal,21,6,137.942338934063,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,normal,23,2,8.68009309494019,Shrub deserts
+chamFor,normal,23,3,41.9960983098116,Shrub deserts
+chamFor,normal,23,4,11.8896842129412,Shrub deserts
+chamFor,normal,26,2,1929.54879212609,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,normal,26,3,12252.9030207031,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,normal,26,4,14802.1937616698,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,normal,26,5,380.681330636373,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,normal,26,6,48.6446459934526,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,normal,27,2,796.005195847715,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,normal,27,3,253.750448458016,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,normal,27,4,62.1741949246349,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,normal,28,2,7468.48273732959,Broadleaf deciduous forests in subtropical zone
+chamFor,normal,28,3,2471.81574213942,Broadleaf deciduous forests in subtropical zone
+chamFor,normal,28,4,1949.40727364255,Broadleaf deciduous forests in subtropical zone
+chamFor,normal,28,5,14.0812187274241,Broadleaf deciduous forests in subtropical zone
+chamFor,normal,29,3,10.2243805789361,Dwarf semi-arboreous deserts
+chamFor,normal,30,2,116680.424739191,Needleleaf forests in subtropical zone
+chamFor,normal,30,3,135016.987244398,Needleleaf forests in subtropical zone
+chamFor,normal,30,4,107514.895741118,Needleleaf forests in subtropical zone
+chamFor,normal,30,5,554.425548265995,Needleleaf forests in subtropical zone
+chamFor,normal,30,6,17.6468404228568,Needleleaf forests in subtropical zone
+chamFor,normal,30,7,6.23969509302902,Needleleaf forests in subtropical zone
+chamFor,normal,31,2,18.8741280097299,Grass and Carex spp. high-cold steppes
+chamFor,normal,31,3,8.71018728431034,Grass and Carex spp. high-cold steppes
+chamFor,normal,31,4,0.725832648889065,Grass and Carex spp. high-cold steppes
+chamFor,normal,33,2,329.992054283729,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,normal,33,3,113.44539090311,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,normal,33,4,67.0180948672147,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,normal,33,5,2.96359877180481,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,normal,34,2,917.190201985548,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,34,3,2032.44898703369,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,34,4,414.871762557918,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,34,5,227.346060539354,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,34,6,21.1326273597794,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,34,7,0.781741390516758,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,normal,36,2,2915.29761552192,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,normal,36,3,4689.85829048576,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,normal,36,4,2887.99380011391,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,normal,36,5,190.100646673278,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,normal,36,6,4.41941571141052,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,normal,37,2,978.116673639345,Needleleaf forests in temperate zone
+chamFor,normal,37,3,401.311168940264,Needleleaf forests in temperate zone
+chamFor,normal,37,4,166.254094382913,Needleleaf forests in temperate zone
+chamFor,normal,39,2,4765.0552577583,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,normal,39,3,2705.7867858853,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,normal,39,4,367.986989031693,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,normal,39,5,47.4639361841316,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,normal,40,2,94185.4364333575,Subtropical and tropical grasslands
+chamFor,normal,40,3,61857.909965318,Subtropical and tropical grasslands
+chamFor,normal,40,4,29050.5615743228,Subtropical and tropical grasslands
+chamFor,normal,40,5,474.496139326017,Subtropical and tropical grasslands
+chamFor,normal,40,6,10.1394703771243,Subtropical and tropical grasslands
+chamFor,normal,40,7,0.782932729968071,Subtropical and tropical grasslands
+chamFor,normal,41,2,1003.35470165738,Temperate grasslands
+chamFor,normal,41,3,1183.17180342223,Temperate grasslands
+chamFor,normal,41,4,750.908339154319,Temperate grasslands
+chamFor,normal,44,2,139331.949442248,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,normal,44,3,91782.7718593183,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,normal,44,4,47424.9041171489,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,normal,44,5,634.783522846002,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,normal,44,6,1.47441514812565,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,normal,45,2,312.070009693354,Subalpine needleleaf evergreen scrubs
+chamFor,normal,45,3,1068.28470596582,Subalpine needleleaf evergreen scrubs
+chamFor,normal,45,4,62.8521955914393,Subalpine needleleaf evergreen scrubs
+chamFor,normal,45,5,17.6928806470819,Subalpine needleleaf evergreen scrubs
+chamFor,normal,46,2,14819.0410380922,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,normal,46,3,8079.77549156571,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,normal,46,4,928.058919145097,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,normal,46,5,153.444500912998,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,normal,47,2,62117.5511565825,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,normal,47,3,17670.6283716193,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,normal,47,4,2867.91722397602,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,normal,47,5,117.296213794004,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,normal,48,2,453.71020478771,Subtropical and tropical marshes
+chamFor,normal,48,3,73.8711525349312,Subtropical and tropical marshes
+chamFor,normal,48,4,85.0162536457629,Subtropical and tropical marshes
+chamFor,normal,49,2,33324.4515017218,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,49,3,36861.6519648175,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,49,4,28187.815522645,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,49,5,1222.95521691438,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,49,6,616.632727094099,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,49,7,34.4032796481342,Broadleaf evergreen forests in subtropical zone
+chamFor,normal,50,2,781.835540596995,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,normal,50,3,80.8588066081657,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,normal,50,4,2.24543246881866,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,normal,51,2,2.31795783120394,Needleleaf forests in tropical zone
+chamFor,normal,52,2,3208.36282692469,Tropical rain forests
+chamFor,normal,52,3,1353.55409039027,Tropical rain forests
+chamFor,normal,52,4,477.391054436763,Tropical rain forests
+chamFor,normal,52,5,46.7537733118658,Tropical rain forests
+chamFor,normal,53,2,13860.976932066,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,53,3,7126.94776934357,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,53,4,2161.69083783568,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,53,5,97.2941559282813,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,53,6,21.8526520134459,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,53,7,17.1544185198488,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,normal,54,2,1533.01676109393,Tropical mangroves
+chamFor,normal,54,3,495.956489184987,Tropical mangroves
+chamFor,normal,54,4,22.8719533523922,Tropical mangroves
+chamFor,normal,55,2,977.510998308638,Tropical monsoon forests
+chamFor,normal,55,3,792.720556659929,Tropical monsoon forests
+chamFor,normal,55,4,190.083703666289,Tropical monsoon forests
+chamFor,normal,55,5,0.794142371969223,Tropical monsoon forests
+chamFor,2011-2040SSP245,1,2,296.164800167757,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP245,1,3,122.312375848194,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP245,1,4,0.760392791102886,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP245,2,2,825.704085060336,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP245,2,3,89.1112539261556,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP245,2,4,45.5065026318159,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP245,3,2,4627.60738339626,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP245,3,3,552.412224044945,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP245,3,4,221.308359917392,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP245,3,5,11.0008837573371,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP245,3,6,2.9112662054224,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP245,4,2,105.463251466196,"Grass, Carex and forb swamp meadows"
+chamFor,2011-2040SSP245,4,3,7.63306677292442,"Grass, Carex and forb swamp meadows"
+chamFor,2011-2040SSP245,4,4,0.763578764581204,"Grass, Carex and forb swamp meadows"
+chamFor,2011-2040SSP245,5,2,6164.8465078926,Grass and forb meadows
+chamFor,2011-2040SSP245,5,3,4293.2407658031,Grass and forb meadows
+chamFor,2011-2040SSP245,5,4,658.587201182022,Grass and forb meadows
+chamFor,2011-2040SSP245,5,5,18.2203127675209,Grass and forb meadows
+chamFor,2011-2040SSP245,6,2,316.193127956332,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP245,6,3,0.744960896208286,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP245,6,4,14.8971586841564,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP245,7,2,2868.99290120545,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP245,7,3,1700.25484370003,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP245,7,4,922.857580936115,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP245,7,5,35.8226770135827,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP245,7,6,0.746950301437378,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP245,8,2,57921.094780074,Rare / original raster odd value
+chamFor,2011-2040SSP245,8,3,19551.5978771149,Rare / original raster odd value
+chamFor,2011-2040SSP245,8,4,11692.6654855548,Rare / original raster odd value
+chamFor,2011-2040SSP245,8,5,30.3948855524535,Rare / original raster odd value
+chamFor,2011-2040SSP245,8,6,3.1493553627677,Rare / original raster odd value
+chamFor,2011-2040SSP245,10,2,43651.90635882,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,10,3,17701.1235813544,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,10,4,814.399954678207,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,10,5,320.301167088754,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,10,6,150.791961214653,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,10,7,3.121456835814,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP245,11,2,47.8483839302311,Temperate grass and forb meadow steppes
+chamFor,2011-2040SSP245,13,2,0.711168613706112,Temperate tufted grass steppes
+chamFor,2011-2040SSP245,15,2,52.6066152070627,Grass and forb halophytic meadows
+chamFor,2011-2040SSP245,16,2,4699.87118143435,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP245,16,3,1617.3727238383,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP245,16,4,154.309479423928,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP245,16,5,27.4561687257342,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP245,18,2,4809.24032392282,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP245,18,3,693.973527590836,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP245,18,4,170.96228486796,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP245,18,5,14.7061087530789,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP245,19,2,111.23356504093,No vegetation
+chamFor,2011-2040SSP245,19,3,7.48981228336382,No vegetation
+chamFor,2011-2040SSP245,20,2,520.875930266187,Alpine sparse vegetation
+chamFor,2011-2040SSP245,20,3,121.501729109268,Alpine sparse vegetation
+chamFor,2011-2040SSP245,21,2,184640.20171707,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP245,21,3,46260.8916021853,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP245,21,4,28970.7979203561,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP245,21,5,624.853376462767,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP245,21,6,63.869208418612,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP245,23,2,22.9360260686483,Shrub deserts
+chamFor,2011-2040SSP245,23,3,9.50971535917187,Shrub deserts
+chamFor,2011-2040SSP245,23,4,30.1201341898728,Shrub deserts
+chamFor,2011-2040SSP245,26,2,6119.82450182716,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,26,3,9558.70325081516,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,26,4,12036.671947761,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,26,5,163.890357058307,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,26,6,22.7196053653913,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,27,2,554.657655726387,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP245,27,3,176.731405634778,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP245,27,4,41.9742286411943,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP245,28,2,8590.00915360934,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP245,28,3,2341.19656691575,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP245,28,4,1689.93629359303,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP245,28,5,8.14528318171978,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP245,29,3,10.2243805789361,Dwarf semi-arboreous deserts
+chamFor,2011-2040SSP245,30,2,161382.231274775,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,30,3,99257.025337139,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,30,4,79187.1538278164,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,30,5,361.63124150403,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,30,6,4.68389572162342,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,30,7,7.0221821776247,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP245,31,2,2.17775887212372,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP245,31,3,13.792843028975,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP245,31,4,0.726093651395321,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP245,33,2,186.873727643167,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP245,33,3,193.749303305143,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP245,33,4,36.8323674440613,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP245,34,2,880.861370067242,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP245,34,3,1992.60420992151,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP245,34,4,456.917261530278,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP245,34,5,210.24481070395,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP245,34,6,18.7699029260273,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP245,36,2,3800.40342215799,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP245,36,3,3688.86067974007,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP245,36,4,2101.73223366799,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP245,36,5,80.6472239232416,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP245,36,6,2.19901281151438,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP245,37,2,1296.02114298416,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP245,37,3,214.793921989605,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP245,37,4,9.15469994045353,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP245,39,2,4740.7197127681,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,39,3,2920.57070284788,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,39,4,300.113190727823,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,39,5,37.6502742501259,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,40,2,109906.412074528,Subtropical and tropical grasslands
+chamFor,2011-2040SSP245,40,3,47743.784953387,Subtropical and tropical grasslands
+chamFor,2011-2040SSP245,40,4,20990.5982924413,Subtropical and tropical grasslands
+chamFor,2011-2040SSP245,40,5,405.6806513942,Subtropical and tropical grasslands
+chamFor,2011-2040SSP245,40,6,16.402435183713,Subtropical and tropical grasslands
+chamFor,2011-2040SSP245,41,2,2080.84367977992,Temperate grasslands
+chamFor,2011-2040SSP245,41,3,390.866074537066,Temperate grasslands
+chamFor,2011-2040SSP245,41,4,189.515711348062,Temperate grasslands
+chamFor,2011-2040SSP245,44,2,182303.889504182,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,44,3,73530.4131701683,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,44,4,36305.8604885427,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,44,5,392.796309881883,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,45,2,250.653371727691,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP245,45,3,1095.65275411295,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP245,45,4,116.449239278726,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP245,45,5,11.6381480914822,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP245,46,2,17550.491880508,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP245,46,3,8284.57297952783,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP245,46,4,706.982394239277,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP245,46,5,120.049175583019,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP245,47,2,72324.540889282,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP245,47,3,18410.7892089427,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP245,47,4,2371.64477742226,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP245,47,5,104.633497666586,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP245,48,2,375.164898499131,Subtropical and tropical marshes
+chamFor,2011-2040SSP245,48,3,26.5761740983076,Subtropical and tropical marshes
+chamFor,2011-2040SSP245,48,4,111.495975098081,Subtropical and tropical marshes
+chamFor,2011-2040SSP245,49,2,36274.6885737733,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,49,3,30766.5172861334,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,49,4,27240.2171663434,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,49,5,1055.70907755531,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,49,6,574.982316103686,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,49,7,5.47504267220163,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP245,50,2,826.428453174884,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,50,3,146.575472238798,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,50,4,3.77118299823618,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP245,51,2,1.50941339787054,Needleleaf forests in tropical zone
+chamFor,2011-2040SSP245,52,2,3017.26954620788,Tropical rain forests
+chamFor,2011-2040SSP245,52,3,1006.90625718536,Tropical rain forests
+chamFor,2011-2040SSP245,52,4,615.288095785663,Tropical rain forests
+chamFor,2011-2040SSP245,52,5,16.6268702505031,Tropical rain forests
+chamFor,2011-2040SSP245,53,2,29005.8452442346,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,53,3,3676.61145421605,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,53,4,1751.97670959229,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,53,5,70.5547328495421,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,53,6,24.1771036247425,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,53,7,7.01771453905916,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP245,54,2,6213.27632626453,Tropical mangroves
+chamFor,2011-2040SSP245,54,3,64.7105170427346,Tropical mangroves
+chamFor,2011-2040SSP245,54,4,0.790866734086514,Tropical mangroves
+chamFor,2011-2040SSP245,55,2,1097.78920805136,Tropical monsoon forests
+chamFor,2011-2040SSP245,55,3,711.202684619592,Tropical monsoon forests
+chamFor,2011-2040SSP245,55,4,239.480788816255,Tropical monsoon forests
+chamFor,2011-2040SSP245,55,5,1.58833028277111,Tropical monsoon forests
+chamFor,2041-2070SSP245,1,2,319.540472085866,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2041-2070SSP245,1,3,148.107480347618,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2041-2070SSP245,2,2,812.192347605928,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP245,2,3,103.027902253634,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP245,2,4,9.44110415897513,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP245,3,2,4651.48287130221,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP245,3,3,507.46643659715,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP245,3,4,164.124075608547,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP245,3,5,7.43146245851469,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP245,4,2,78.46258085072,"Grass, Carex and forb swamp meadows"
+chamFor,2041-2070SSP245,4,3,5.34299641044045,"Grass, Carex and forb swamp meadows"
+chamFor,2041-2070SSP245,5,2,6856.75197016814,Grass and forb meadows
+chamFor,2041-2070SSP245,5,3,3075.8326037928,Grass and forb meadows
+chamFor,2041-2070SSP245,5,4,396.048064466987,Grass and forb meadows
+chamFor,2041-2070SSP245,5,5,15.2065824915013,Grass and forb meadows
+chamFor,2041-2070SSP245,6,2,659.907090729128,Cold-temperate and temperate marshes
+chamFor,2041-2070SSP245,7,2,2977.2468270361,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP245,7,3,1891.57554025577,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP245,7,4,572.959057797637,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP245,7,5,13.4940867123532,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP245,8,2,66614.5713483605,Rare / original raster odd value
+chamFor,2041-2070SSP245,8,3,13529.1775134779,Rare / original raster odd value
+chamFor,2041-2070SSP245,8,4,6418.14238865968,Rare / original raster odd value
+chamFor,2041-2070SSP245,8,5,4.71143951159573,Rare / original raster odd value
+chamFor,2041-2070SSP245,10,2,45842.0966391846,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,10,3,19158.0419954001,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,10,4,833.660517884129,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,10,5,294.882520749448,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,10,6,144.552695462389,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,10,7,2.34041475321341,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP245,11,2,41.4075068410611,Temperate grass and forb meadow steppes
+chamFor,2041-2070SSP245,13,2,8.53539555685234,Temperate tufted grass steppes
+chamFor,2041-2070SSP245,15,2,52.6066152070627,Grass and forb halophytic meadows
+chamFor,2041-2070SSP245,16,2,5862.52256826519,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP245,16,3,1780.18437796842,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP245,16,4,183.303741073581,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP245,16,5,30.3814477690334,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP245,18,2,5486.40316406129,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP245,18,3,963.683483713685,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP245,18,4,229.268676053065,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP245,18,5,8.85249291236401,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP245,19,2,161.98019757716,No vegetation
+chamFor,2041-2070SSP245,19,3,18.0006897544012,No vegetation
+chamFor,2041-2070SSP245,20,2,642.895590570129,Alpine sparse vegetation
+chamFor,2041-2070SSP245,20,3,221.58302711023,Alpine sparse vegetation
+chamFor,2041-2070SSP245,21,2,184576.617209231,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP245,21,3,31518.385938748,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP245,21,4,15259.8500158457,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP245,21,5,609.279985734765,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP245,21,6,31.1887651606183,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP245,23,2,24.5210560546737,Shrub deserts
+chamFor,2041-2070SSP245,23,3,18.2288324696598,Shrub deserts
+chamFor,2041-2070SSP245,23,4,19.0233107240987,Shrub deserts
+chamFor,2041-2070SSP245,23,5,0.792676369260788,Shrub deserts
+chamFor,2041-2070SSP245,26,2,9236.96969217423,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,26,3,7978.49244089201,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,26,4,7918.39016606817,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,26,5,94.7035238460145,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,26,6,20.373722915834,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,27,2,888.300359337282,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP245,27,3,91.6585635913801,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP245,27,4,24.5833696813178,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP245,28,2,9589.3585167453,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP245,28,3,2697.36781609499,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP245,28,4,1277.30579967247,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP245,28,5,5.26291009103823,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP245,29,3,10.2243805789361,Dwarf semi-arboreous deserts
+chamFor,2041-2070SSP245,30,2,189735.988883998,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,30,3,76716.3072107183,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,30,4,46959.9172646264,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,30,5,889.565734280533,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,30,6,10.9277020167179,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,30,7,3.11984754651451,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP245,31,2,19.598720365119,Grass and Carex spp. high-cold steppes
+chamFor,2041-2070SSP245,31,4,15.2447040401111,Grass and Carex spp. high-cold steppes
+chamFor,2041-2070SSP245,33,2,234.787248847651,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP245,33,3,183.516259010835,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP245,33,4,11.5311735564451,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP245,34,2,868.34653640191,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP245,34,3,1907.30904454922,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP245,34,4,469.724354919453,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP245,34,5,209.958313298274,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP245,34,6,25.0724700391793,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP245,36,2,4573.0832334378,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP245,36,3,2748.0500145389,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP245,36,4,1541.54923160841,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP245,36,5,28.1918634165306,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP245,36,6,2.22125033462763,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP245,37,2,1309.7691026384,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP245,37,3,254.358735696364,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP245,37,4,2.18607028878641,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP245,39,2,4810.30482348139,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,39,3,3488.39048428626,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,39,4,252.26565473222,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,39,5,44.3195494295654,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,40,2,115580.94194112,Subtropical and tropical grasslands
+chamFor,2041-2070SSP245,40,3,42706.2277437084,Subtropical and tropical grasslands
+chamFor,2041-2070SSP245,40,4,15081.4896490974,Subtropical and tropical grasslands
+chamFor,2041-2070SSP245,40,5,416.312336692173,Subtropical and tropical grasslands
+chamFor,2041-2070SSP245,40,6,23.4556068638992,Subtropical and tropical grasslands
+chamFor,2041-2070SSP245,41,2,2859.64095806376,Temperate grasslands
+chamFor,2041-2070SSP245,41,3,45.6618411599946,Temperate grasslands
+chamFor,2041-2070SSP245,41,4,20.7379939320703,Temperate grasslands
+chamFor,2041-2070SSP245,43,2,2.89855472420263,High-cold marshes
+chamFor,2041-2070SSP245,44,2,200262.167553461,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,44,3,65388.5378421078,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,44,4,23419.647454479,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,44,5,376.88644334434,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,45,2,241.668519269054,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP245,45,3,1066.32237103036,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP245,45,4,163.254094666244,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP245,45,5,14.6706437958102,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP245,46,2,19750.4936667275,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP245,46,3,9031.81511334273,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP245,46,4,749.372786489886,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP245,46,5,135.17176644715,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP245,46,6,0.744960896208286,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP245,47,2,82024.3756619173,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP245,47,3,24476.068902184,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP245,47,4,2431.74092193015,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP245,47,5,155.151828288122,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP245,48,2,487.125736522536,Subtropical and tropical marshes
+chamFor,2041-2070SSP245,48,3,12.9668268119988,Subtropical and tropical marshes
+chamFor,2041-2070SSP245,48,4,117.443856589741,Subtropical and tropical marshes
+chamFor,2041-2070SSP245,49,2,41454.6981135167,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,49,3,28538.4383619532,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,49,4,19480.6149402359,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,49,5,826.346628462898,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,49,6,549.941580988671,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,49,7,1.56467641620398,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP245,50,2,552.964205834048,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,50,3,377.357064119488,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,50,4,2.26327937372208,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,50,5,0.754155549999714,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP245,51,2,1.50941339787054,Needleleaf forests in tropical zone
+chamFor,2041-2070SSP245,52,2,2749.97774635716,Tropical rain forests
+chamFor,2041-2070SSP245,52,3,757.946366632269,Tropical rain forests
+chamFor,2041-2070SSP245,52,4,287.55813307431,Tropical rain forests
+chamFor,2041-2070SSP245,52,5,12.6927849907923,Tropical rain forests
+chamFor,2041-2070SSP245,53,2,29907.1980909983,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,53,3,1916.13971378221,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,53,4,1232.31233105242,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,53,5,54.0567867686901,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,53,6,22.6102871070242,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,53,7,3.89877520372391,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP245,54,2,6350.63625610363,Tropical mangroves
+chamFor,2041-2070SSP245,54,3,5.42065953895283,Tropical mangroves
+chamFor,2041-2070SSP245,55,2,1431.34096651516,Tropical monsoon forests
+chamFor,2041-2070SSP245,55,3,373.622939171292,Tropical monsoon forests
+chamFor,2041-2070SSP245,55,4,91.220758076212,Tropical monsoon forests
+chamFor,2041-2070SSP245,55,5,0.794187910801888,Tropical monsoon forests
+chamFor,2071-2100SSP245,1,2,335.108028193432,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2071-2100SSP245,1,3,160.268125330966,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2071-2100SSP245,2,2,795.953283361781,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2071-2100SSP245,2,3,110.077547190015,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2071-2100SSP245,2,4,7.95371157434416,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2071-2100SSP245,3,2,4511.43310816329,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP245,3,3,771.834240763648,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP245,3,4,84.6419561781683,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP245,3,5,8.24212029589224,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP245,4,2,94.14671990835,"Grass, Carex and forb swamp meadows"
+chamFor,2071-2100SSP245,4,3,11.4496286529932,"Grass, Carex and forb swamp meadows"
+chamFor,2071-2100SSP245,5,2,6507.8926755606,Grass and forb meadows
+chamFor,2071-2100SSP245,5,3,2977.08601452698,Grass and forb meadows
+chamFor,2071-2100SSP245,5,4,309.827806117102,Grass and forb meadows
+chamFor,2071-2100SSP245,5,5,17.4787136559796,Grass and forb meadows
+chamFor,2071-2100SSP245,6,2,1116.96582284727,Cold-temperate and temperate marshes
+chamFor,2071-2100SSP245,7,2,2956.40210147072,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP245,7,3,2006.42255358296,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP245,7,4,313.048480412978,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP245,7,5,5.20189433107519,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP245,8,2,65259.303909302,Rare / original raster odd value
+chamFor,2071-2100SSP245,8,3,13014.0719916009,Rare / original raster odd value
+chamFor,2071-2100SSP245,8,4,3433.24226144688,Rare / original raster odd value
+chamFor,2071-2100SSP245,8,5,1.56878679132175,Rare / original raster odd value
+chamFor,2071-2100SSP245,10,2,44652.639781966,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,10,3,21941.5502734778,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,10,4,798.197928236071,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,10,5,246.434802682739,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,10,6,123.460468451887,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,10,7,1.56032686471796,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP245,11,2,42.1219520847068,Temperate grass and forb meadow steppes
+chamFor,2071-2100SSP245,13,2,8.53539555685234,Temperate tufted grass steppes
+chamFor,2071-2100SSP245,15,2,51.1337655182595,Grass and forb halophytic meadows
+chamFor,2071-2100SSP245,16,2,6210.92770917187,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP245,16,3,2097.80200386937,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP245,16,4,184.728633382828,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP245,16,5,30.6257769502039,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP245,16,6,0.74707031942749,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP245,18,2,5440.88658638434,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP245,18,3,1497.82190571685,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP245,18,4,200.671018213485,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP245,18,5,5.16499892476082,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP245,19,2,164.799710831391,No vegetation
+chamFor,2071-2100SSP245,19,3,45.7308213862944,No vegetation
+chamFor,2071-2100SSP245,20,2,760.629993512384,Alpine sparse vegetation
+chamFor,2071-2100SSP245,20,3,295.961673804745,Alpine sparse vegetation
+chamFor,2071-2100SSP245,21,2,177504.36561207,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP245,21,3,23591.426663884,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP245,21,4,8693.36232832855,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP245,21,5,372.686005426037,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP245,21,6,21.8375739469867,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP245,23,2,34.0329416570821,Shrub deserts
+chamFor,2071-2100SSP245,23,3,22.9850768029895,Shrub deserts
+chamFor,2071-2100SSP245,23,4,5.54785715762138,Shrub deserts
+chamFor,2071-2100SSP245,26,2,11173.7962418019,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,26,3,6700.39041911184,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,26,4,5014.39689347189,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,26,5,75.4438228531709,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,26,6,14.8939480667386,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,27,2,1858.56926896363,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2071-2100SSP245,27,3,117.082552830124,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2071-2100SSP245,27,4,9.40006947540045,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2071-2100SSP245,28,2,9311.0005438843,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP245,28,3,3500.31958181479,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP245,28,4,751.79190984663,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP245,28,5,5.26291009103823,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP245,29,2,3.14570344704151,Dwarf semi-arboreous deserts
+chamFor,2071-2100SSP245,29,3,7.07867713189459,Dwarf semi-arboreous deserts
+chamFor,2071-2100SSP245,30,2,188876.789110939,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,30,3,67869.6488843949,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,30,4,25909.7778682153,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,30,5,763.645269271374,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,30,6,13.2689205312171,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,30,7,0.779886252792835,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP245,31,2,18.1465330623283,Grass and Carex spp. high-cold steppes
+chamFor,2071-2100SSP245,31,3,6.53386412627268,Grass and Carex spp. high-cold steppes
+chamFor,2071-2100SSP245,31,4,8.71083991383839,Grass and Carex spp. high-cold steppes
+chamFor,2071-2100SSP245,33,2,229.305818339554,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP245,33,3,218.024244743058,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP245,33,4,6.29891013859034,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP245,34,2,725.785402575017,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP245,34,3,1954.66656085755,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP245,34,4,456.92023396951,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP245,34,5,205.104698429833,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP245,34,6,38.4882500197163,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP245,36,2,4783.30440168058,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP245,36,3,2456.16537801596,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP245,36,4,952.031687285487,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP245,36,5,17.6751008165855,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP245,36,6,0.746649980270863,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP245,37,2,989.029242758911,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP245,37,3,216.698772602174,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP245,37,4,2.91553487666225,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP245,39,2,4423.82431312623,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,39,3,4097.97088353714,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,39,4,345.997184953247,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,39,5,43.6647261746354,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,40,2,108772.062643716,Subtropical and tropical grasslands
+chamFor,2071-2100SSP245,40,3,42722.5506541216,Subtropical and tropical grasslands
+chamFor,2071-2100SSP245,40,4,11329.4452092407,Subtropical and tropical grasslands
+chamFor,2071-2100SSP245,40,5,308.66803049135,Subtropical and tropical grasslands
+chamFor,2071-2100SSP245,40,6,23.4767354820423,Subtropical and tropical grasslands
+chamFor,2071-2100SSP245,41,2,2845.6019197844,Temperate grasslands
+chamFor,2071-2100SSP245,41,3,109.885468535787,Temperate grasslands
+chamFor,2071-2100SSP245,41,4,2.9631565226078,Temperate grasslands
+chamFor,2071-2100SSP245,43,2,4.377698882092,High-cold marshes
+chamFor,2071-2100SSP245,44,2,201513.208120196,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,44,3,60045.5535181717,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,44,4,15136.0862827279,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,44,5,308.819156260144,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,45,2,254.397404793263,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP245,45,3,1055.74435828908,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP245,45,4,178.341890756013,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP245,45,5,19.2052470813351,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP245,46,2,20035.5225518967,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP245,46,3,9780.59178379054,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP245,46,4,891.715776458792,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP245,46,5,139.090362852201,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP245,46,6,1.49348023214436,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP245,47,2,95992.5592295749,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP245,47,3,30929.4458662368,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP245,47,4,2936.84081606239,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP245,47,5,217.694111596195,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP245,48,2,181.950394270041,Subtropical and tropical marshes
+chamFor,2071-2100SSP245,48,3,26.2363413863773,Subtropical and tropical marshes
+chamFor,2071-2100SSP245,48,4,88.143427938714,Subtropical and tropical marshes
+chamFor,2071-2100SSP245,49,2,45086.0999345804,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,49,3,24892.5308539183,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,49,4,13759.6814784083,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,49,5,712.785153713965,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,49,6,509.854840630774,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,49,7,2.3469650097394,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP245,50,2,440.501844961235,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,50,3,500.787600625127,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,50,4,16.2595551164346,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,50,5,1.50778763251972,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP245,51,2,1.50941339787054,Needleleaf forests in tropical zone
+chamFor,2071-2100SSP245,52,2,2492.70239273688,Tropical rain forests
+chamFor,2071-2100SSP245,52,3,348.503455616456,Tropical rain forests
+chamFor,2071-2100SSP245,52,4,110.506315474614,Tropical rain forests
+chamFor,2071-2100SSP245,53,2,27075.3906784675,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP245,53,3,1317.60974952637,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP245,53,4,738.902723184934,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP245,53,5,48.5214018825212,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP245,53,6,24.9499464377327,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP245,54,2,5468.28892846908,Tropical mangroves
+chamFor,2071-2100SSP245,55,2,1329.60944731005,Tropical monsoon forests
+chamFor,2071-2100SSP245,55,3,158.381980807277,Tropical monsoon forests
+chamFor,2071-2100SSP245,55,4,19.6304075032644,Tropical monsoon forests
+chamFor,2011-2040SSP585,1,2,293.141297081168,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP585,1,3,130.731987470846,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP585,1,4,0.760392791102886,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2011-2040SSP585,2,2,826.706866780832,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP585,2,3,113.739213876013,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP585,2,4,18.8251653074131,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2011-2040SSP585,3,2,4577.43789585709,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP585,3,3,515.640799674371,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP585,3,4,215.802427999835,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP585,3,5,7.35750883097649,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP585,3,6,2.9112662054224,Broadleaf deciduous forests in temperate zone
+chamFor,2011-2040SSP585,4,2,259.27053875415,"Grass, Carex and forb swamp meadows"
+chamFor,2011-2040SSP585,4,3,4.58086182772875,"Grass, Carex and forb swamp meadows"
+chamFor,2011-2040SSP585,5,2,6276.21937404606,Grass and forb meadows
+chamFor,2011-2040SSP585,5,3,4279.95883216752,Grass and forb meadows
+chamFor,2011-2040SSP585,5,4,599.08057938082,Grass and forb meadows
+chamFor,2011-2040SSP585,5,5,13.6584142993484,Grass and forb meadows
+chamFor,2011-2040SSP585,6,2,349.218554910554,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP585,6,3,1.48986123950195,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP585,6,4,13.4072974446545,Cold-temperate and temperate marshes
+chamFor,2011-2040SSP585,7,2,2911.11277619135,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP585,7,3,1719.46499735607,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP585,7,4,856.925585037934,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP585,7,5,29.0871666120539,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP585,7,6,1.49390060287476,Deciduous scrubs in temperate zone
+chamFor,2011-2040SSP585,8,2,60077.5748032401,Rare / original raster odd value
+chamFor,2011-2040SSP585,8,3,19491.8861876347,Rare / original raster odd value
+chamFor,2011-2040SSP585,8,4,10203.5961403328,Rare / original raster odd value
+chamFor,2011-2040SSP585,8,5,30.4396275364409,Rare / original raster odd value
+chamFor,2011-2040SSP585,8,6,3.1493553627677,Rare / original raster odd value
+chamFor,2011-2040SSP585,10,2,43837.0733617135,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,10,3,17878.3900975316,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,10,4,828.556897846228,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,10,5,325.640684505277,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,10,6,149.237180206762,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,10,7,3.9016454440074,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2011-2040SSP585,11,2,44.265423597919,Temperate grass and forb meadow steppes
+chamFor,2011-2040SSP585,13,2,0.711168613706112,Temperate tufted grass steppes
+chamFor,2011-2040SSP585,15,2,52.6066152070627,Grass and forb halophytic meadows
+chamFor,2011-2040SSP585,16,2,4682.09376124067,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP585,16,3,1670.79745856053,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP585,16,4,163.353825525682,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP585,16,5,28.9528587365017,Kobresia spp. and forb high-cold meadows
+chamFor,2011-2040SSP585,18,2,4815.60770974252,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP585,18,3,701.192459578823,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP585,18,4,180.026614791282,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP585,18,5,13.2178601438718,Subalpine broadleaf deciduous scrubs
+chamFor,2011-2040SSP585,19,2,113.488979249405,No vegetation
+chamFor,2011-2040SSP585,19,3,7.48981228336382,No vegetation
+chamFor,2011-2040SSP585,20,2,540.284843640916,Alpine sparse vegetation
+chamFor,2011-2040SSP585,20,3,122.254073831741,Alpine sparse vegetation
+chamFor,2011-2040SSP585,21,2,193181.648905194,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP585,21,3,45770.0110066387,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP585,21,4,27049.538877902,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP585,21,5,644.828176210835,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP585,21,6,60.7488934579845,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2011-2040SSP585,23,2,23.7279630704784,Shrub deserts
+chamFor,2011-2040SSP585,23,3,5.547856826159,Shrub deserts
+chamFor,2011-2040SSP585,23,4,33.2900557210555,Shrub deserts
+chamFor,2011-2040SSP585,26,2,6612.68010872338,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,26,3,9402.32144758209,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,26,4,11587.0886800763,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,26,5,156.32801137021,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,26,6,24.9593148125949,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,27,2,534.85221749442,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP585,27,3,159.038854691889,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP585,27,4,36.1929824194245,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2011-2040SSP585,28,2,8808.64722830572,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP585,28,3,2332.96909667749,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP585,28,4,1632.07268890957,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP585,28,5,7.4346570962019,Broadleaf deciduous forests in subtropical zone
+chamFor,2011-2040SSP585,29,3,10.2243805789361,Dwarf semi-arboreous deserts
+chamFor,2011-2040SSP585,30,2,167839.149662883,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,30,3,99794.7250256163,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,30,4,74072.3380196087,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,30,5,330.000630139726,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,30,6,5.46403515661621,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,30,7,7.0221821776247,Needleleaf forests in subtropical zone
+chamFor,2011-2040SSP585,31,2,3.62948944364977,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP585,31,3,10.8887293488584,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP585,31,4,4.35597469125271,Grass and Carex spp. high-cold steppes
+chamFor,2011-2040SSP585,33,2,169.553100799034,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP585,33,3,195.235613075285,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP585,33,4,37.5704073779421,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2011-2040SSP585,34,2,870.101451741945,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP585,34,3,1982.8013702054,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP585,34,4,446.808885038257,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP585,34,5,222.791159606457,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP585,34,6,19.5698831462517,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2011-2040SSP585,36,2,3964.29351145013,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP585,36,3,3778.53516610139,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP585,36,4,1923.28697262626,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP585,36,5,75.4929717471609,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP585,36,6,1.46520408507633,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2011-2040SSP585,37,2,1302.92723208147,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP585,37,3,222.949870975792,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP585,37,4,6.13464497737598,Needleleaf forests in temperate zone
+chamFor,2011-2040SSP585,39,2,4820.78161537233,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,39,3,2962.54519253857,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,39,4,287.513877614876,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,39,5,41.3755713528123,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,40,2,110795.374357166,Subtropical and tropical grasslands
+chamFor,2011-2040SSP585,40,3,48762.6305752892,Subtropical and tropical grasslands
+chamFor,2011-2040SSP585,40,4,18716.8126516743,Subtropical and tropical grasslands
+chamFor,2011-2040SSP585,40,5,373.573015307421,Subtropical and tropical grasslands
+chamFor,2011-2040SSP585,40,6,14.8402008965344,Subtropical and tropical grasslands
+chamFor,2011-2040SSP585,41,2,2269.41447460303,Temperate grasslands
+chamFor,2011-2040SSP585,41,3,304.004577211348,Temperate grasslands
+chamFor,2011-2040SSP585,41,4,203.582694298504,Temperate grasslands
+chamFor,2011-2040SSP585,44,2,188755.15989305,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,44,3,72191.9206338154,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,44,4,33863.1833139215,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,44,5,345.569418700992,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,45,2,233.218823966133,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP585,45,3,1101.74228634315,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP585,45,4,130.790410430323,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP585,45,5,11.6381480914822,Subalpine needleleaf evergreen scrubs
+chamFor,2011-2040SSP585,46,2,17655.5227042319,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP585,46,3,8407.48396980704,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP585,46,4,702.247016862484,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP585,46,5,126.068033018477,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP585,46,6,1.49281887866974,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2011-2040SSP585,47,2,77858.9287324397,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP585,47,3,18938.4875612925,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP585,47,4,2199.32304553256,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP585,47,5,97.6249223757248,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2011-2040SSP585,48,2,527.839109349382,Subtropical and tropical marshes
+chamFor,2011-2040SSP585,48,3,28.8965536677175,Subtropical and tropical marshes
+chamFor,2011-2040SSP585,48,4,109.175595528671,Subtropical and tropical marshes
+chamFor,2011-2040SSP585,49,2,36704.957950884,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,49,3,31439.625228773,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,49,4,25874.8300948093,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,49,5,1069.28851306982,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,49,6,575.830670400693,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,49,7,7.82195810017061,Broadleaf evergreen forests in subtropical zone
+chamFor,2011-2040SSP585,50,2,843.535681644313,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,50,3,137.196140764624,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,50,4,3.77118299823618,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2011-2040SSP585,51,2,1.50941339787054,Needleleaf forests in tropical zone
+chamFor,2011-2040SSP585,52,2,3119.39467876898,Tropical rain forests
+chamFor,2011-2040SSP585,52,3,1006.66631643502,Tropical rain forests
+chamFor,2011-2040SSP585,52,4,600.298936616366,Tropical rain forests
+chamFor,2011-2040SSP585,52,5,17.4134970009069,Tropical rain forests
+chamFor,2011-2040SSP585,53,2,29560.1447234889,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,53,3,3397.6100800538,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,53,4,1677.97757718406,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,53,5,67.4382834668455,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,53,6,23.4029222960606,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,53,7,7.01771453905916,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2011-2040SSP585,54,2,6379.83708378622,Tropical mangroves
+chamFor,2011-2040SSP585,54,3,58.339356306056,Tropical mangroves
+chamFor,2011-2040SSP585,54,4,1.58173346817303,Tropical mangroves
+chamFor,2011-2040SSP585,55,2,1200.30222263934,Tropical monsoon forests
+chamFor,2011-2040SSP585,55,3,633.873997203019,Tropical monsoon forests
+chamFor,2011-2040SSP585,55,4,228.475297561888,Tropical monsoon forests
+chamFor,2011-2040SSP585,55,5,1.58833028277111,Tropical monsoon forests
+chamFor,2041-2070SSP585,1,2,350.643908118143,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2041-2070SSP585,1,3,134.53142834092,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2041-2070SSP585,2,2,799.654252977544,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP585,2,3,82.615602418428,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP585,2,4,3.61617328128243,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2041-2070SSP585,3,2,4573.68084378704,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP585,3,3,588.614240760274,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP585,3,4,54.7014149617448,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP585,3,5,4.51984875463438,Broadleaf deciduous forests in temperate zone
+chamFor,2041-2070SSP585,4,2,93.4574896749206,"Grass, Carex and forb swamp meadows"
+chamFor,2041-2070SSP585,4,3,7.63306677292442,"Grass, Carex and forb swamp meadows"
+chamFor,2041-2070SSP585,5,2,6664.01193691812,Grass and forb meadows
+chamFor,2041-2070SSP585,5,3,2760.90010187166,Grass and forb meadows
+chamFor,2041-2070SSP585,5,4,293.171154096994,Grass and forb meadows
+chamFor,2041-2070SSP585,5,5,15.2025717074957,Grass and forb meadows
+chamFor,2041-2070SSP585,6,2,859.527784518474,Cold-temperate and temperate marshes
+chamFor,2041-2070SSP585,7,2,3032.66170755148,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP585,7,3,1911.35550011344,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP585,7,4,304.80614559696,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP585,7,5,3.74920300918436,Deciduous scrubs in temperate zone
+chamFor,2041-2070SSP585,8,2,66570.4860041839,Rare / original raster odd value
+chamFor,2041-2070SSP585,8,3,12607.8079149621,Rare / original raster odd value
+chamFor,2041-2070SSP585,8,4,4009.53835269633,Rare / original raster odd value
+chamFor,2041-2070SSP585,10,2,45432.5993407367,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,10,3,20577.7957035949,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,10,4,794.161511101449,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,10,5,249.381414766474,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,10,6,127.44028468966,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,10,7,2.34051547291136,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2041-2070SSP585,11,2,40.6930615974155,Temperate grass and forb meadow steppes
+chamFor,2041-2070SSP585,13,2,8.53539555685234,Temperate tufted grass steppes
+chamFor,2041-2070SSP585,15,2,52.6066152070627,Grass and forb halophytic meadows
+chamFor,2041-2070SSP585,16,2,6271.73327594482,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP585,16,3,1912.24363173949,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP585,16,4,172.761572507188,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP585,16,5,30.450250366282,Kobresia spp. and forb high-cold meadows
+chamFor,2041-2070SSP585,18,2,5536.77174239185,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP585,18,3,1302.47978336657,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP585,18,4,209.185963768491,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP585,18,5,6.65232455601931,Subalpine broadleaf deciduous scrubs
+chamFor,2041-2070SSP585,19,2,161.818212603312,No vegetation
+chamFor,2041-2070SSP585,19,3,39.7839314828486,No vegetation
+chamFor,2041-2070SSP585,20,2,733.069343895336,Alpine sparse vegetation
+chamFor,2041-2070SSP585,20,3,286.899897853869,Alpine sparse vegetation
+chamFor,2041-2070SSP585,21,2,173972.490796462,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP585,21,3,25693.9551208413,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP585,21,4,10084.3178715586,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP585,21,5,476.864697223825,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP585,21,6,24.1740436091113,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2041-2070SSP585,23,2,29.2767914017267,Shrub deserts
+chamFor,2041-2070SSP585,23,3,25.363612892015,Shrub deserts
+chamFor,2041-2070SSP585,23,4,7.92547132395125,Shrub deserts
+chamFor,2041-2070SSP585,26,2,10944.1881647546,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,26,3,6395.21193426238,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,26,4,6054.59156799355,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,26,5,79.0537322270699,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,26,6,14.8939480667386,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,27,2,1018.96446386487,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP585,27,3,88.8107384871612,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP585,27,4,0.723143173127651,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2041-2070SSP585,28,2,9390.89842541443,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP585,28,3,3085.49931517243,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP585,28,4,831.501851015808,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP585,28,5,5.26291009103823,Broadleaf deciduous forests in subtropical zone
+chamFor,2041-2070SSP585,29,3,10.2243805789361,Dwarf semi-arboreous deserts
+chamFor,2041-2070SSP585,30,2,193990.983850127,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,30,3,64714.1311837936,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,30,4,31167.5469633234,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,30,5,893.541073831036,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,30,6,12.4890342784243,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,30,7,0.779886252792835,Needleleaf forests in subtropical zone
+chamFor,2041-2070SSP585,31,2,19.598720365119,Grass and Carex spp. high-cold steppes
+chamFor,2041-2070SSP585,31,3,1.45199157402372,Grass and Carex spp. high-cold steppes
+chamFor,2041-2070SSP585,31,4,13.7927124660873,Grass and Carex spp. high-cold steppes
+chamFor,2041-2070SSP585,33,2,234.617165144937,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP585,33,3,211.201242773924,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP585,33,4,1.57511116220522,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2041-2070SSP585,34,2,830.931828103471,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP585,34,3,1873.89480611869,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP585,34,4,459.193267672587,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP585,34,5,209.057975171447,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP585,34,6,36.8752699228611,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2041-2070SSP585,36,2,4859.91732034205,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP585,36,3,2363.14906006271,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP585,36,4,1105.56475710169,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP585,36,5,19.1922616553192,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2041-2070SSP585,37,2,1018.805005676,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP585,37,3,199.928188185471,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP585,37,4,2.22656194787884,Needleleaf forests in temperate zone
+chamFor,2041-2070SSP585,39,2,4578.26347004369,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,39,3,3811.78710031523,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,39,4,295.964223630261,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,39,5,38.3422160518861,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,40,2,113259.997184932,Subtropical and tropical grasslands
+chamFor,2041-2070SSP585,40,3,41286.9722158225,Subtropical and tropical grasslands
+chamFor,2041-2070SSP585,40,4,11779.3895902446,Subtropical and tropical grasslands
+chamFor,2041-2070SSP585,40,5,335.657725385201,Subtropical and tropical grasslands
+chamFor,2041-2070SSP585,40,6,24.2596682120104,Subtropical and tropical grasslands
+chamFor,2041-2070SSP585,41,2,2907.8889951913,Temperate grasslands
+chamFor,2041-2070SSP585,41,3,79.9798263021031,Temperate grasslands
+chamFor,2041-2070SSP585,41,4,2.22865175496626,Temperate grasslands
+chamFor,2041-2070SSP585,43,2,4.377698882092,High-cold marshes
+chamFor,2041-2070SSP585,44,2,202718.935917008,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,44,3,58912.4618336673,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,44,4,17307.8423340609,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,44,5,349.00577328239,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,45,2,282.650790430039,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP585,45,3,1048.0240145124,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP585,45,4,151.163559899096,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP585,45,5,14.6719202342019,Subalpine needleleaf evergreen scrubs
+chamFor,2041-2070SSP585,46,2,20169.3423902893,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP585,46,3,9381.15116675005,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP585,46,4,777.084090304115,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP585,46,5,128.552683070595,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP585,46,6,0.746770156079292,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2041-2070SSP585,47,2,91152.6709170993,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP585,47,3,28598.1482493256,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP585,47,4,2648.55072517383,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP585,47,5,203.688013091027,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2041-2070SSP585,48,2,312.20521290235,Subtropical and tropical marshes
+chamFor,2041-2070SSP585,48,3,21.8392935298781,Subtropical and tropical marshes
+chamFor,2041-2070SSP585,48,4,97.1377481016841,Subtropical and tropical marshes
+chamFor,2041-2070SSP585,49,2,45149.2070508908,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,49,3,24904.9325071723,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,49,4,15360.5460781201,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,49,5,753.731517024126,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,49,6,520.860998386661,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,49,7,2.34671677292824,Broadleaf evergreen forests in subtropical zone
+chamFor,2041-2070SSP585,50,2,481.01017644745,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,50,3,469.78334276756,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,50,4,15.4593214755168,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,50,5,0.754155549999714,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2041-2070SSP585,51,2,1.50941339787054,Needleleaf forests in tropical zone
+chamFor,2041-2070SSP585,52,2,2698.39931848888,Tropical rain forests
+chamFor,2041-2070SSP585,52,3,394.278958469558,Tropical rain forests
+chamFor,2041-2070SSP585,52,4,156.564342709639,Tropical rain forests
+chamFor,2041-2070SSP585,53,2,29016.6132377027,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP585,53,3,1358.51128212193,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP585,53,4,877.01184498936,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP585,53,5,51.6945336935596,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP585,53,6,24.9499464377327,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2041-2070SSP585,54,2,5919.37335622434,Tropical mangroves
+chamFor,2041-2070SSP585,55,2,1364.40596133029,Tropical monsoon forests
+chamFor,2041-2070SSP585,55,3,167.179284306404,Tropical monsoon forests
+chamFor,2041-2070SSP585,55,4,27.4844266470556,Tropical monsoon forests
+chamFor,2071-2100SSP585,1,2,363.678194256216,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2071-2100SSP585,1,3,175.250973252339,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2071-2100SSP585,1,4,0.75863820755434,One year one ripe fields with cold-tolerant crops of short growth duration
+chamFor,2071-2100SSP585,2,2,472.751773612078,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2071-2100SSP585,2,3,86.8776652045731,Needleleaf forests in cold-temperate zone and on mountains in temperate zone
+chamFor,2071-2100SSP585,3,2,3811.7749807814,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP585,3,3,1052.66448011056,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP585,3,4,72.3503437262106,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP585,3,5,5.203450294384,Broadleaf deciduous forests in temperate zone
+chamFor,2071-2100SSP585,4,2,25.8867532208586,"Grass, Carex and forb swamp meadows"
+chamFor,2071-2100SSP585,4,3,54.1654497845845,"Grass, Carex and forb swamp meadows"
+chamFor,2071-2100SSP585,5,2,6082.01999787743,Grass and forb meadows
+chamFor,2071-2100SSP585,5,3,3320.36172835807,Grass and forb meadows
+chamFor,2071-2100SSP585,5,4,181.068287220352,Grass and forb meadows
+chamFor,2071-2100SSP585,5,5,26.0840418705545,Grass and forb meadows
+chamFor,2071-2100SSP585,6,2,139.631543928493,Cold-temperate and temperate marshes
+chamFor,2071-2100SSP585,7,2,2830.67069249975,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP585,7,3,1580.12780706411,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP585,7,4,315.912257721379,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP585,7,5,7.46746122495317,Deciduous scrubs in temperate zone
+chamFor,2071-2100SSP585,8,2,51400.5508446395,Rare / original raster odd value
+chamFor,2071-2100SSP585,8,3,11013.0032200956,Rare / original raster odd value
+chamFor,2071-2100SSP585,8,4,780.069142651096,Rare / original raster odd value
+chamFor,2071-2100SSP585,10,2,39193.2154046609,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP585,10,3,25563.7713597733,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP585,10,4,587.718545934798,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP585,10,5,160.991420007075,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP585,10,6,78.1607578272529,Needleleaf forests on mountains in subtropical and tropical zones
+chamFor,2071-2100SSP585,11,2,22.8405614654861,Temperate grass and forb meadow steppes
+chamFor,2071-2100SSP585,13,2,8.53539555685234,Temperate tufted grass steppes
+chamFor,2071-2100SSP585,15,2,3.61195385892248,Grass and forb halophytic meadows
+chamFor,2071-2100SSP585,15,3,0.722483283712387,Grass and forb halophytic meadows
+chamFor,2071-2100SSP585,16,2,5632.04712313835,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP585,16,3,3484.62171098522,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP585,16,4,81.4047353194308,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP585,16,5,3.73684608106136,Kobresia spp. and forb high-cold meadows
+chamFor,2071-2100SSP585,18,2,4660.11131125961,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP585,18,3,2917.0839830752,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP585,18,4,41.8167033169365,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP585,18,5,1.48600352176571,Subalpine broadleaf deciduous scrubs
+chamFor,2071-2100SSP585,19,2,224.937592476459,No vegetation
+chamFor,2071-2100SSP585,19,3,97.3784469704471,No vegetation
+chamFor,2071-2100SSP585,20,2,1269.0591095507,Alpine sparse vegetation
+chamFor,2071-2100SSP585,20,3,583.833005938576,Alpine sparse vegetation
+chamFor,2071-2100SSP585,21,2,100789.77641923,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP585,21,3,10185.2023062363,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP585,21,4,2485.94659882265,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP585,21,5,72.6222765665665,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP585,21,6,5.45879930420733,One year two ripes or three ripes grain fields; evergreen orchards and subtropical economic tree plantations
+chamFor,2071-2100SSP585,23,2,13.4712960990696,Shrub deserts
+chamFor,2071-2100SSP585,23,3,16.6348876662045,Shrub deserts
+chamFor,2071-2100SSP585,23,4,2.37682854698753,Shrub deserts
+chamFor,2071-2100SSP585,24,2,3.64500005216122,Semi-shrub and dwarf semi-shrub deserts
+chamFor,2071-2100SSP585,26,2,9019.70294374582,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,26,3,3158.69856690312,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,26,4,1063.70199805345,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,26,5,52.7672121697278,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,26,6,10.9762293498206,Bamboo forests and scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,27,2,1884.97080532028,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2071-2100SSP585,27,3,49.1917521552668,Two years three ripes or one year two ripes grain fields and deciduous orchards
+chamFor,2071-2100SSP585,28,2,7810.45585713898,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP585,28,3,1802.20823778289,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP585,28,4,281.493500018534,Broadleaf deciduous forests in subtropical zone
+chamFor,2071-2100SSP585,29,2,3.14599296669388,Dwarf semi-arboreous deserts
+chamFor,2071-2100SSP585,29,3,7.07838761224222,Dwarf semi-arboreous deserts
+chamFor,2071-2100SSP585,30,2,130139.044893376,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP585,30,3,40600.7923508858,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP585,30,4,4658.5587831052,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP585,30,5,126.77407505376,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP585,30,6,12.4873728532891,Needleleaf forests in subtropical zone
+chamFor,2071-2100SSP585,31,3,15.2447040401111,Grass and Carex spp. high-cold steppes
+chamFor,2071-2100SSP585,33,2,93.2706341593847,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP585,33,3,266.50348369636,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP585,33,4,0.776108847611427,One year one ripe grain fields and cold-tolerant economic crop fields; deciduous orchards
+chamFor,2071-2100SSP585,34,2,531.740231967061,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP585,34,3,1822.21881395891,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP585,34,4,448.95845632612,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP585,34,5,148.225319517773,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP585,34,6,75.5479311850333,"Needleleaf, evergreen and deciduous broadleaf mixed forests on mountains in subtropical zone"
+chamFor,2071-2100SSP585,36,2,4364.26658108194,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP585,36,3,1358.81841785047,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP585,36,4,471.285196973436,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP585,36,5,1.48448012237787,Broadleaf evergreen and deciduous mixed forests in subtropical zone
+chamFor,2071-2100SSP585,37,2,409.847598762318,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP585,37,3,221.889544025456,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP585,37,4,9.47800603712177,Needleleaf forests in temperate zone
+chamFor,2071-2100SSP585,39,2,3776.70505311634,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,39,3,5257.1442697034,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,39,4,306.583853285279,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,39,5,41.4781389235406,Sclerophyllous broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,40,2,85268.3459181999,Subtropical and tropical grasslands
+chamFor,2071-2100SSP585,40,3,29600.3527522061,Subtropical and tropical grasslands
+chamFor,2071-2100SSP585,40,4,4603.96286836282,Subtropical and tropical grasslands
+chamFor,2071-2100SSP585,40,5,41.1910691778088,Subtropical and tropical grasslands
+chamFor,2071-2100SSP585,40,6,13.2989086621466,Subtropical and tropical grasslands
+chamFor,2071-2100SSP585,41,2,1440.40908288774,Temperate grasslands
+chamFor,2071-2100SSP585,41,4,0.735702584470272,Temperate grasslands
+chamFor,2071-2100SSP585,43,2,4.377698882092,High-cold marshes
+chamFor,2071-2100SSP585,44,2,162991.620082566,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,44,3,35931.5790763267,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,44,4,4305.35227759537,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,44,5,79.2445461088953,Broadleaf evergreen and deciduous scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,45,2,541.499015438055,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP585,45,3,844.918701310584,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP585,45,4,169.35466359476,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP585,45,5,22.9891502985621,Subalpine needleleaf evergreen scrubs
+chamFor,2071-2100SSP585,46,2,18491.8081274796,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP585,46,3,12369.3468914017,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP585,46,4,739.000520492986,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP585,46,5,63.3307972114887,Subalpine sclerophyllous broadleaf evergreen scrubs
+chamFor,2071-2100SSP585,47,2,84974.9808909617,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP585,47,3,30563.3606703662,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP585,47,4,1508.61279233531,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP585,47,5,22.6927185916863,One year two ripes grain fields; evergreen and deciduous orchards; economic tree plantations
+chamFor,2071-2100SSP585,48,2,57.2473287605867,Subtropical and tropical marshes
+chamFor,2071-2100SSP585,48,3,21.2553317006712,Subtropical and tropical marshes
+chamFor,2071-2100SSP585,48,4,20.6942539355359,Subtropical and tropical marshes
+chamFor,2071-2100SSP585,49,2,35086.8157266961,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,49,3,14490.7151985207,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,49,4,4762.92281546094,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,49,5,459.507699422113,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,49,6,451.389165427169,Broadleaf evergreen forests in subtropical zone
+chamFor,2071-2100SSP585,50,2,395.618496129111,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,50,3,404.259489993214,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,50,4,10.0276577880445,Evergreen xeromorphic succulent thorny scrubs in subtropical and tropical zones
+chamFor,2071-2100SSP585,52,2,516.325525169201,Tropical rain forests
+chamFor,2071-2100SSP585,52,3,49.1696065986471,Tropical rain forests
+chamFor,2071-2100SSP585,52,4,5.48654352803945,Tropical rain forests
+chamFor,2071-2100SSP585,53,2,12714.1928193334,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP585,53,3,505.285798304008,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP585,53,4,304.320843977395,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP585,53,5,32.8285152883768,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP585,53,6,22.6121577565537,One year three ripes grain fields; tropical evergreen orchards and economic tree plantations
+chamFor,2071-2100SSP585,54,2,276.490239804598,Tropical mangroves
+chamFor,2071-2100SSP585,55,2,391.235949539138,Tropical monsoon forests
+chamFor,2071-2100SSP585,55,3,1.58231687018204,Tropical monsoon forests
