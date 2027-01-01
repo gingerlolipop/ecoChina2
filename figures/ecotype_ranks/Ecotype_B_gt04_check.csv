@@ -1,0 +1,7 @@
+"scenario","rank","criterion","precision","mapped_cells","retained_cells","excluded_equal_0.4","excluded_below_0.4","rank_absent","minimum_retained","domain"
+"normal",1,"dual suitability > 0.4","FLT4S",12374358,12285006,2,88684,666,0.400008678436279,"n_zone_ranked available"
+"normal",2,"dual suitability > 0.4","FLT4S",12374358,11063470,7,1300672,10209,0.400000542402267,"n_zone_ranked available"
+"normal",3,"dual suitability > 0.4","FLT4S",12374358,8726686,22,3588383,59267,0.400000125169754,"n_zone_ranked available"
+"2071-2100SSP585",1,"dual suitability > 0.4","FLT4S",12374358,10906042,638,1467678,0,0.400000065565109,"n_zone_ranked available"
+"2071-2100SSP585",2,"dual suitability > 0.4","FLT4S",12374358,7999872,1279,4373020,187,0.400000035762787,"n_zone_ranked available"
+"2071-2100SSP585",3,"dual suitability > 0.4","FLT4S",12374358,4703625,573,7649729,20431,0.400000035762787,"n_zone_ranked available"
