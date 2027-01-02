@@ -466,7 +466,7 @@ draw_novelty <- function(nat, zone, maps, out) {
       a <- initial[,,2,t]
       check(colSums(a),colSums(totals[,,2,main,t]),.002,"initial match counts")
       d <- summarize(initial[,,1,t],a)
-      d$share_of_all_new_losses_pct <- pct(d$new_zero_km2,sum(d$new_zero_km2))
+      d$share_of_all_new_losses_pct <- pct(d$new_zero_km2,rep(sum(d$new_zero_km2),nrow(d)))
       data.frame(scenario=sc[t+1],ref_joint_count=bands,d)
     }))
     # Fixed view for the two late periods. Same systematic sample in
