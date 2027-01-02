@@ -1,0 +1,11 @@
+PASS: paired climate and soil checks
+Cells: 12374320
+Area_km2: 8487854.50
+Reference: 1961-1990. Climate >= 0.40. Soil > 0.20 (main).
+All 53 ecotypes. 2968 marginal records checked. 42 paired comparisons.
+The two-band local GeoTIFF uses SSP245 then SSP585 for 2071-2100.
+Missing cells are NA. Gray combines classes 1, 4 and 5.
+Percentages of pathways use only the newly unmatched area. Blank = undefined.
+Bounds are logical bounds from zone areas, not confidence intervals.
+One soil threshold is used at both endpoints of each sensitivity comparison.
+R 4.6.1 terra 1.9.25
