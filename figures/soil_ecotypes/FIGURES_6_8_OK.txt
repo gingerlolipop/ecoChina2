@@ -1,0 +1,10 @@
+PASS: Figures 6 and 8 and Tables 6-7
+Original R paired GeoTIFF
+Panel D shows areas by reference map zone in km2. No percentages.
+Both maps use the same display cells. Areas are from full-resolution R summaries.
+Colours (climate below threshold / failed soil threshold / total / other): #1A1A1A #A36B31 #7E7E7E #EBEBE9
+Table 6 contains the reference period and all six future projections. Percentages use unrounded areas.
+Table 7 excludes Z19. The final row (Z30) is a forest comparison only.
+Figure 8 palette: apricot to ochre for loss, teal for gain, empty cells white.
+Figure 8: 62 area changes, 47 losses, 15 gains, six pairs of area-weighted means.
+R 4.6.1
